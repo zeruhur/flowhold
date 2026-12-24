@@ -1,0 +1,275 @@
+[
+  {
+    "objectID": "docs/print-and-play.html",
+    "href": "docs/print-and-play.html",
+    "title": "Print and Play",
+    "section": "",
+    "text": "You need a printer, scissors or a cutter, and some small counters.\nThere are two versions of the same game. The rules, numbers, and effects are identical, so choose the one you like.\nEach card file has two 40-card decks, eight Strongholds, the Escalation Track, and a turn summary. All files are black and white and use little ink."
+  },
+  {
+    "objectID": "docs/print-and-play.html#cards",
+    "href": "docs/print-and-play.html#cards",
+    "title": "Print and Play",
+    "section": "Cards",
+    "text": "Cards\n\nPrint single-sided at 100% scale. Do not use “Fit to page”.\nCut along the grey borders. The marks in the margins help you line up a ruler.\nUse card stock, or put each card in a sleeve with a playing card behind it. The cards are 63 × 88 mm."
+  },
+  {
+    "objectID": "docs/print-and-play.html#quick-rules-booklet",
+    "href": "docs/print-and-play.html#quick-rules-booklet",
+    "title": "Print and Play",
+    "section": "Quick rules booklet",
+    "text": "Quick rules booklet\n\nPrint single-sided at 100% scale.\nCrease the sheet along every dashed line, then open it.\nFold it in half, short side to short side. Cut along the solid black line, starting from the fold.\nOpen the sheet and fold it in half lengthwise, with the text on the outside.\nPush the two short ends toward the center and close the booklet with the cover at the front."
+  },
+  {
+    "objectID": "docs/print-and-play.html#counters",
+    "href": "docs/print-and-play.html#counters",
+    "title": "Print and Play",
+    "section": "Counters",
+    "text": "Counters\nUse coins, beads, or anything small to track Flow, damage, and Integrity. Each Stronghold card has its Integrity track printed on it."
+  },
+  {
+    "objectID": "docs/print-and-play.html#start-a-game",
+    "href": "docs/print-and-play.html#start-a-game",
+    "title": "Print and Play",
+    "section": "Start a game",
+    "text": "Start a game\nWith Set 0, one player takes Vanguard with The Open Road and the other takes Bastion with The Long Wall. With Horde and Hold, use the Horde with The Goblin Camp and the Hold with The Mountain Gate. The quick rules cover the setup. The Core Engine has the complete rules."
+  },
+  {
+    "objectID": "docs/print-and-play.html#tell-us-how-it-went",
+    "href": "docs/print-and-play.html#tell-us-how-it-went",
+    "title": "Print and Play",
+    "section": "Tell us how it went",
+    "text": "Tell us how it went\nOpen an issue with the decks you used, who went first, who won, and how many turns the game took. The most useful question right now: did anyone choose to keep Flow for the opponent’s turn, and did it feel worthwhile?"
+  },
+  {
+    "objectID": "docs/horde-and-hold.html",
+    "href": "docs/horde-and-hold.html",
+    "title": "Flowhold: Horde and Hold",
+    "section": "",
+    "text": "The mountain has one gate, two armies, and not enough room for both. Horde and Hold is Set 0 with a fantasy flavor: ten sheets of nine cards, ready to print.\nEvery number and effect is identical to Set 0, so the test results of Set 0 also apply here. Use one version or the other, and do not mix their cards in the same deck: the same card would have two names, and that breaks the limit of 3 copies."
+  },
+  {
+    "objectID": "docs/horde-and-hold.html#horde",
+    "href": "docs/horde-and-hold.html#horde",
+    "title": "Flowhold: Horde and Hold",
+    "section": "Horde",
+    "text": "Horde\nStronghold: The Goblin Camp (Press). The fast deck. Goblins and orcs attack early and spend their Flow every turn. When their Integrity is low, the Surge effects switch on.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nQty\nName\nType\nCost\nFlow\nS/R\nTraits\nRules\n\n\n\n\nHH-1-001\n3\nGoblin Runner\nPersistent\n1\n1\n2/1\nGoblin\n\n\n\nHH-1-002\n3\nOrc Raider\nPersistent\n2\n1\n3/2\nOrc\n\n\n\nHH-1-003\n3\nEmber Shaman\nPersistent\n2\n1\n2/2\nOrc\nEcho: Deal 1 damage to a Persistent.\n\n\nHH-1-004\n3\nGoblin Stalker\nPersistent\n3\n1\n3/3\nGoblin\nAnchor.\n\n\nHH-1-005\n3\nBlood Captain\nPersistent\n3\n1\n3/3\nOrc\nSurge [10]: Draw one card.\n\n\nHH-1-006\n3\nBone Catapult\nPersistent\n4\n2\n5/3\nConstruct\n\n\n\nHH-1-007\n3\nOrc Warlord\nPersistent\n5\n1\n5/5\nOrc\nBrace [1].\n\n\nHH-1-008\n2\nLast Berserker\nPersistent\n6\n1\n7/5\nOrc\nVolatile.\n\n\nHH-1-009\n3\nBurning Arrow\nEvent\n1\n2\n\nTactic\nSwift. Deal 2 damage to a Persistent.\n\n\nHH-1-010\n3\nWar Horn\nEvent\n1\n2\n\nTactic\nSwift. Play only during a Conflict. Your side’s total Strength gets +3 in this Conflict.\n\n\nHH-1-011\n3\nRaven Scouts\nEvent\n2\n1\n\nOmen\nDraw two cards.\n\n\nHH-1-012\n3\nJagged Blade\nModifier\n1\n1\n\nGear\nLinked [Orc]. Attached Persistent gets +2 Strength.\n\n\nHH-1-013\n2\nDragonfire\nEvent\n2\n2\n\nMagic\nDeal 2 damage to the opponent’s Stronghold. Surge [10]: Deal 2 more.\n\n\nHH-1-014\n3\nBlood Frenzy\nEvent\n1\n1\n\nMagic\nReady one Committed Persistent you control."
+  },
+  {
+    "objectID": "docs/horde-and-hold.html#hold",
+    "href": "docs/horde-and-hold.html#hold",
+    "title": "Flowhold: Horde and Hold",
+    "section": "Hold",
+    "text": "Hold\nStronghold: The Mountain Gate (Fortify). The slow deck. Dwarves block with Guards, keep some Flow for reactions, and win with large Persistents. Tunnel Fighter can enter play in the middle of a Conflict and defend at once.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nQty\nName\nType\nCost\nFlow\nS/R\nTraits\nRules\n\n\n\n\nHH-1-015\n3\nGatekeeper\nPersistent\n1\n1\n1/3\nDwarf\nGuard.\n\n\nHH-1-016\n3\nAxe Veteran\nPersistent\n2\n1\n2/3\nDwarf\n\n\n\nHH-1-017\n3\nRune Obelisk\nPersistent\n2\n1\n0/4\nConstruct\nReaction, Commit this card: The attackers’ total Strength gets -2 in this Conflict.\n\n\nHH-1-018\n3\nForge Healer\nPersistent\n3\n2\n2/4\nDwarf\n1 Flow, Commit this card: Remove up to 2 damage from a Persistent you control.\n\n\nHH-1-019\n3\nOath Shield\nPersistent\n3\n2\n2/4\nDwarf\nGuard. Brace [1].\n\n\nHH-1-020\n3\nWatchtower\nPersistent\n4\n2\n3/6\nConstruct\nGuard.\n\n\nHH-1-021\n3\nTunnel Fighter\nPersistent\n4\n1\n3/4\nDwarf\nSwift.\n\n\nHH-1-022\n3\nElder Thane\nPersistent\n5\n1\n4/6\nDwarf\nAnchor. Brace [1].\n\n\nHH-1-023\n2\nStone Golem\nPersistent\n6\n1\n6/8\nConstruct\n\n\n\nHH-1-024\n3\nRockfall\nEvent\n2\n2\n\nTactic\nSwift. Deal 3 damage to a Persistent.\n\n\nHH-1-025\n3\nShield Wall\nEvent\n1\n2\n\nTactic\nSwift. Play only during a Conflict. Your side’s total Strength gets +3 in this Conflict.\n\n\nHH-1-026\n3\nAncestral Tome\nEvent\n2\n0\n\nLore\nDraw one card. Echo: Draw one card.\n\n\nHH-1-027\n3\nRune Armor\nModifier\n1\n1\n\nGear\nLinked [Dwarf]. Attached Persistent gets +3 Resilience.\n\n\nHH-1-028\n2\nCave-In\nEvent\n4\n2\n\nTactic\nVolatile. Deal 5 damage to a Persistent."
+  },
+  {
+    "objectID": "docs/horde-and-hold.html#strongholds",
+    "href": "docs/horde-and-hold.html#strongholds",
+    "title": "Flowhold: Horde and Hold",
+    "section": "Strongholds",
+    "text": "Strongholds\nEach has 20 Integrity and one ability from Core Engine Section 10.1.\n\n\n\nCode\nName\nAbility\n\n\n\n\nHH-1-101\nThe Goblin Camp\nPress\n\n\nHH-1-102\nThe Mountain Gate\nFortify\n\n\nHH-1-103\nThe Wizard’s Study\nInsight\n\n\nHH-1-104\nThe Silver Well\nFlow Surge\n\n\nHH-1-105\nThe Fighting Pit\nRally\n\n\nHH-1-106\nThe Old Graveyard\nRecall\n\n\nHH-1-107\nThe Thieves’ Den\nDisrupt\n\n\nHH-1-108\nThe Sacred Grove\nMend"
+  },
+  {
+    "objectID": "docs/horde-and-hold.html#icon-credits",
+    "href": "docs/horde-and-hold.html#icon-credits",
+    "title": "Flowhold: Horde and Hold",
+    "section": "Icon credits",
+    "text": "Icon credits\nThe icons come from game-icons.net and are used under the Creative Commons Attribution 3.0 license. They were changed to grey fill with a black outline. The quick rules cover uses the Dragonfire icon.\n\n\n\nCard\nIcon\nAuthor\n\n\n\n\nGoblin Runner\ngoblin\nCaro Asercion\n\n\nOrc Raider\norc-head\nDelapouite\n\n\nEmber Shaman\nfire-bowl\nLorc\n\n\nGoblin Stalker\nhooded-assassin\nDarkZaitzev\n\n\nBlood Captain\ncrossed-axes\nLorc\n\n\nBone Catapult\ncatapult\nHeavenlyDog\n\n\nOrc Warlord\nhorned-helm\nLorc\n\n\nLast Berserker\nbarbarian\nDelapouite\n\n\nBurning Arrow\nflaming-arrow\nLorc\n\n\nWar Horn\nhunting-horn\nLorc\n\n\nRaven Scouts\nraven\nLorc\n\n\nJagged Blade\ncroc-sword\nLorc\n\n\nDragonfire\nspiked-dragon-head\nDelapouite\n\n\nBlood Frenzy\nenrage\nDelapouite\n\n\nGatekeeper\ndwarf-face\nDelapouite\n\n\nAxe Veteran\nbattle-axe\nLorc\n\n\nRune Obelisk\nobelisk\nDelapouite\n\n\nForge Healer\nanvil-impact\nLorc\n\n\nOath Shield\nbordered-shield\nLorc\n\n\nWatchtower\nwatchtower\nDelapouite\n\n\nTunnel Fighter\nmining\nLorc\n\n\nElder Thane\nthrone-king\nDelapouite\n\n\nStone Golem\nrock-golem\nDelapouite\n\n\nRockfall\nfalling-rocks\nDelapouite\n\n\nShield Wall\nvibrating-shield\nDelapouite\n\n\nAncestral Tome\nspell-book\nDelapouite\n\n\nRune Armor\nbreastplate\nLorc\n\n\nCave-In\nearth-crack\nLorc\n\n\nThe Goblin Camp\ngoblin-camp\nDelapouite\n\n\nThe Mountain Gate\ndungeon-gate\nDelapouite\n\n\nThe Wizard’s Study\nwizard-face\nDelapouite\n\n\nThe Silver Well\nwell\nDelapouite\n\n\nThe Fighting Pit\nsword-clash\nLorc\n\n\nThe Old Graveyard\ngraveyard\nDelapouite\n\n\nThe Thieves’ Den\ncloak-dagger\nLorc\n\n\nThe Sacred Grove\nholy-oak\nCathelineau"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Flowhold",
+    "section": "",
+    "text": "An Open Expandable Card Game Engine\nTwo players, two decks, ten sheets of paper.\nPrint and play"
+  },
+  {
+    "objectID": "index.html#how-it-plays",
+    "href": "index.html#how-it-plays",
+    "title": "Flowhold",
+    "section": "How it plays",
+    "text": "How it plays\nEach player defends a Stronghold with 20 Integrity. You pay for cards with Flow, and any card in your hand can be discarded to get a little more. Your Flow lasts through your opponent’s turn, so every turn asks the same question: spend it now, or hold some back to react?\nWhen a Stronghold is damaged, both players start to receive more Flow. The game speeds up as it gets closer to the end."
+  },
+  {
+    "objectID": "index.html#what-is-here",
+    "href": "index.html#what-is-here",
+    "title": "Flowhold",
+    "section": "What is here",
+    "text": "What is here\n\n\nCore Engine\nThe complete rules. They have no setting. Community modules can add themes, factions, card types, and keywords, and cards from different modules can be played together.\nRead the rules\n\n\nSet 0\nThe starter set: Vanguard attacks early, Bastion defends and reacts. It also includes eight Strongholds and the questions that need an answer from playtesters.\nSee the cards"
+  },
+  {
+    "objectID": "index.html#horde-and-hold",
+    "href": "index.html#horde-and-hold",
+    "title": "Flowhold",
+    "section": "Horde and Hold",
+    "text": "Horde and Hold\nDo you prefer goblins and dwarves? This is the same game with a fantasy flavor. Every number and effect is identical to Set 0.\n\n   \n\nSee the fantasy cards"
+  },
+  {
+    "objectID": "index.html#help-test-it",
+    "href": "index.html#help-test-it",
+    "title": "Flowhold",
+    "section": "Help test it",
+    "text": "Help test it\nFlowhold is a draft. Bots have played thousands of games with it, but simple bots cannot say whether it is fun. If you play a game, open an issue and say which decks you used, who went first, who won, and how many turns it took."
+  },
+  {
+    "objectID": "docs/core-engine.html",
+    "href": "docs/core-engine.html",
+    "title": "Flowhold Core Engine",
+    "section": "",
+    "text": "Released under Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). You are free to share and adapt this material for any purpose, provided you credit the original authors and release derivatives under the same license."
+  },
+  {
+    "objectID": "docs/core-engine.html#design-principles",
+    "href": "docs/core-engine.html#design-principles",
+    "title": "Flowhold Core Engine",
+    "section": "1. Design Principles",
+    "text": "1. Design Principles\nFlowhold is a modular, expandable card game engine for two players, designed for community development and print-and-play accessibility. It has three layers:\n\nCore Engine (this document). The universal, genre-neutral rules. It is a complete game system and governs every interaction in multi-module games.\nModule Spec (separate document). The design contract a community expansion must fulfill. Modules add themes, card types, keywords, and optional rules within the bounds set here.\nReleases. Community-created card sets designed against a declared Module Spec.\n\n\nGoverning principles\n\nThe Core Engine does not dictate genre, tone, or setting.\nEvery mechanic in the Core Engine appears at least once in Set 0, the starter set.\nModule content is additive. A Module overrides a Core rule only through a formal Core amendment or where this document explicitly allows it.\nAny two sets that comply with the Core Engine and their Module Specs can be combined in play.\nAll official templates are released in open formats. Every card set includes an ink-light version (black and white, minimal fill areas) for home printing."
+  },
+  {
+    "objectID": "docs/core-engine.html#glossary",
+    "href": "docs/core-engine.html#glossary",
+    "title": "Flowhold Core Engine",
+    "section": "2. Glossary",
+    "text": "2. Glossary\n\n2.1 State terms\nReady. The default, upright state of a Persistent. A Ready Persistent may attack, defend, and activate abilities with a Commit cost.\nCommitted. The state of a Persistent that has been used, shown by rotating the card 90 degrees. A Committed Persistent cannot attack, defend, or activate abilities with a Commit cost. It becomes Ready during its controller’s next Upkeep.\nActive player. The player whose turn it is.\n\n\n2.2 Ability keywords\nAnchor. This card cannot be chosen as the target of an opponent’s card effect or ability. Anchor does not prevent Conflict damage.\nBrace [N]. Prevent the first N damage assigned to this card in each Conflict. If a card has more than one Brace, only the highest N applies.\nEcho. When this card is put into the Discard from anywhere, you may resolve the effect printed in its Echo line. Echo does not trigger if the card goes to the Void.\nGuard. If you assign any defenders, all your Ready Guard Persistents must be among them.\nLinked [Type or Trait]. This Modifier may only be attached to a Persistent with the stated Type or Trait. Example: Linked [Soldier].\nSurge [N]. When this card or ability resolves, if your Stronghold’s Integrity is N or lower, also resolve the effect in its Surge line.\nSwift. This card may be played as a reaction in any Reaction Window. You pay its Cost normally.\nVolatile. If this card would be put into the Discard for any reason, put it into the Void instead."
+  },
+  {
+    "objectID": "docs/core-engine.html#zones",
+    "href": "docs/core-engine.html#zones",
+    "title": "Flowhold Core Engine",
+    "section": "3. Zones",
+    "text": "3. Zones\nEach player has their own Field, Hand, Archive, Discard, and Stronghold Zone. The Void is shared.\nField. Holds Persistents in play and the Modifiers attached to them.\nHand. Hidden from the opponent.\nArchive. The draw deck, face-down. For each card you must draw but cannot because your Archive is empty, your Stronghold loses 1 Integrity.\nDiscard. A face-up pile, visible to all. It receives Persistents that leave play, resolved Events, and pitched cards.\nStronghold Zone. Holds the player’s Stronghold.\nVoid. Holds cards removed from the game, face-up. Its cards interact with nothing unless an effect names the Void.\nEach Module may add one zone of its own. In games where that Module is not Primary, the zone does not exist."
+  },
+  {
+    "objectID": "docs/core-engine.html#card-types",
+    "href": "docs/core-engine.html#card-types",
+    "title": "Flowhold Core Engine",
+    "section": "4. Card Types",
+    "text": "4. Card Types\nPersistent. Played to the Field, Ready. It stays until something removes it. It has Strength and Resilience.\nEvent. Resolves when played, then goes to the Discard.\nModifier. Attached to a card in play, chosen when the Modifier is played. It goes to the Discard when its host leaves play.\nModule Type. Each Module may define one additional card type of its own. In Core-only games this type is not used. See Section 13.\nModules may define subtypes freely. A further base type requires a Core amendment."
+  },
+  {
+    "objectID": "docs/core-engine.html#card-anatomy",
+    "href": "docs/core-engine.html#card-anatomy",
+    "title": "Flowhold Core Engine",
+    "section": "5. Card Anatomy",
+    "text": "5. Card Anatomy\n\n\n\n\n\n\n\n\nField\nRequired for\nNotes\n\n\n\n\nName\nAll cards\nUnique within a set\n\n\nCost\nAll cards\nFlow required to play the card\n\n\nFlow Value\nAll cards\nFlow provided when the card is pitched\n\n\nType\nAll cards\nBase type and any subtype\n\n\nTraits\nAll cards\nComma-separated; may be empty\n\n\nRules Text\nAll cards\nMay be blank\n\n\nStrength\nPersistents\nDamage dealt in a Conflict\n\n\nResilience\nPersistents\nDamage needed to remove the card\n\n\nSet Code\nAll cards\n[Module ID]-[Set Number]-[Card Number]\n\n\nDesigner Credit\nAll cards\nMandatory on community sets\n\n\nLicense Block\nAll cards\nCC BY-SA 4.0 or a compatible open license\n\n\n\nFlow Value limit. A Persistent’s Flow Value cannot exceed half its Cost, rounded up. Events and Modifiers may have a Flow Value up to 2 regardless of Cost, or up to half their Cost, rounded up, if that is higher.\nSet Code. Core cards use CORE as their Module ID. Example: CORE-0-001 is card 1 of Set 0."
+  },
+  {
+    "objectID": "docs/core-engine.html#resource-system",
+    "href": "docs/core-engine.html#resource-system",
+    "title": "Flowhold Core Engine",
+    "section": "6. Resource System",
+    "text": "6. Resource System\n\nFlow\nFlow pays card Costs and ability costs. At the start of your Upkeep you lose any Flow you still have, then gain Flow equal to the current Base Flow.\nYour Flow therefore lasts through your turn and your opponent’s next turn. Spend it now to develop, or keep some to act and react while your opponent is active.\nBase Flow starts at 3 and cannot exceed 7.\n\n\nEscalation Track\nThe Escalation Track is a shared card with four notches. Each Stronghold has three thresholds: 15, 10, and 5 Integrity. The first time a Stronghold’s Integrity drops to or below one of its thresholds, mark one notch. Each notch raises Base Flow by 1 for both players.\n\nEach Stronghold’s thresholds count separately, so both Strongholds crossing 15 marks two notches.\nOne hit that crosses two thresholds marks two notches.\nAfter the fourth notch, further crossings have no effect. Notches are never unmarked.\nThe new Base Flow applies from each player’s next Upkeep.\n\n\n\nPitching\nWhen you pay a Flow cost, you may discard any number of other cards from your Hand. Each pitched card contributes its Flow Value to that payment. Flow from pitching that exceeds the cost is lost."
+  },
+  {
+    "objectID": "docs/core-engine.html#setup-and-turn-structure",
+    "href": "docs/core-engine.html#setup-and-turn-structure",
+    "title": "Flowhold Core Engine",
+    "section": "7. Setup and Turn Structure",
+    "text": "7. Setup and Turn Structure\n\nSetup\n\nEach player places their Stronghold in the Stronghold Zone and sets its Integrity counter.\nEach player shuffles their deck to form their Archive and draws 5 cards.\nEach player may once shuffle their whole Hand back into the Archive and draw 5 new cards.\nChoose the first player at random. The second player draws two additional cards during their first Upkeep.\n\nPlayers then alternate turns. Each turn has three phases.\n\n\nUpkeep\nThe active player, in order:\n\nReadies all their Committed Persistents.\nLoses unspent Flow and gains Base Flow.\nDraws two cards.\nResolves start-of-turn effects in the order they choose.\n\n\n\nAction Window\nStarting with the active player, players alternate taking one action each:\n\nPlay a card. Pay its Cost, then resolve it.\nActivate an ability. Pay its cost, then resolve it.\nDeclare a Conflict. Active player only. See Section 8.\nPass. Passing does not prevent you from acting later in the same window.\n\nWhen both players pass consecutively, the Action Window ends.\n\n\nEnd Phase\n\nEnd-of-turn effects resolve in the order the active player chooses.\nIf the active player has more than 7 cards in Hand, they discard down to 7."
+  },
+  {
+    "objectID": "docs/core-engine.html#conflict",
+    "href": "docs/core-engine.html#conflict",
+    "title": "Flowhold Core Engine",
+    "section": "8. Conflict",
+    "text": "8. Conflict\n\n1. Declare attackers\nChoose one or more Ready Persistents you control and Commit them. A Persistent cannot attack during the turn it entered play. The target is always the opponent’s Stronghold.\nA Reaction Window opens. If no attackers remain when it closes, the Conflict ends.\n\n\n2. Assign defenders\nThe defending player assigns any number of their Ready Persistents as defenders, or none. A Persistent may defend on the turn it entered play. Defending does not Commit a Persistent, so it may defend in several Conflicts in the same turn.\n\n\n3. Compare Strength\nAdd up the total Strength of each side.\n\nNo defenders: the Stronghold loses Integrity equal to the attackers’ total. The Conflict ends.\nWith defenders: if the attackers’ total is higher, the Stronghold loses Integrity equal to the difference.\n\n\n\n4. Deal damage\nIf there are defenders, both sides deal damage at the same time, whoever has the higher total. The attacking player divides damage equal to the attackers’ total among the defenders as they choose. The defending player divides damage equal to the defenders’ total among the attackers as they choose.\nAfter all damage is dealt, check Resilience and the Escalation Track.\n\n\nDamage\nDamage on a Persistent accumulates and does not go away at the end of the turn. When a Persistent’s damage equals or exceeds its Resilience, put it into the Discard immediately.\n\n\nExample\nAda attacks with a 3/3 and a 4/4. Bruno defends with a 2/5. The totals are 7 and 2, so Bruno’s Stronghold loses 5 Integrity. Ada deals 7 damage to the 2/5, which is discarded. Bruno divides 2 damage and puts both on the 3/3. It survives with 2 damage, one short of its Resilience."
+  },
+  {
+    "objectID": "docs/core-engine.html#reaction-windows",
+    "href": "docs/core-engine.html#reaction-windows",
+    "title": "Flowhold Core Engine",
+    "section": "9. Reaction Windows",
+    "text": "9. Reaction Windows\nA Reaction Window opens after a player plays a card, activates an ability, or declares a Conflict, and before that action resolves.\n\nA reaction is a Swift card or an ability marked Reaction. Its cost is paid normally.\nThe opponent of the acting player may react first. Players then alternate, reacting or declining, until both decline consecutively.\nYou cannot react directly to your own action. Once your opponent has reacted, you may respond.\nReactions do not open further windows. They are added to the current one.\nWhen the window closes, reactions resolve from last to first. The original action then resolves.\n\nA Module may add a second Reaction Window to Conflicts, between assigning defenders and comparing Strength."
+  },
+  {
+    "objectID": "docs/core-engine.html#strongholds",
+    "href": "docs/core-engine.html#strongholds",
+    "title": "Flowhold Core Engine",
+    "section": "10. Strongholds",
+    "text": "10. Strongholds\nA Stronghold is not part of the deck. It cannot be Committed, moved, or targeted unless an effect names Strongholds.\nIt carries a Name, starting Integrity, one or two abilities, a Set Code, and a license block. It has no Cost or Flow Value.\nStarting Integrity. 20 with one Standard ability. 17 with two abilities or with any Strong ability.\n\n10.1 Core ability templates\n\n\n\n\n\n\n\n\n\nTemplate\nWhen\nCost\nEffect\n\n\n\n\nInsight\nOnce per turn, as an action\nCommit a Ready Persistent you control\nDraw one card\n\n\nFlow Surge\nOnce per turn, as an action\nCommit a Ready Persistent you control\nGain 2 Flow\n\n\nFortify\nReaction, once per Conflict, when a Conflict is declared against you\nDiscard one card\nReduce damage to your Stronghold in this Conflict by 2\n\n\nRally\nOnce per turn, as an action\n3 Flow\nReady one Committed Persistent you control\n\n\nRecall\nOnce per turn, as an action\n4 Flow\nReturn one card from your Discard to your Hand\n\n\nPress\nOnce per Conflict, as you declare attackers\nCommit a Ready Persistent that is not attacking\nYour attackers’ total Strength gets +2 in this Conflict\n\n\nDisrupt\nOnce per turn, as an action during the opponent’s turn\n3 Flow\nThe opponent discards one card of their choice\n\n\nMend\nOnce per turn, as an action\n1 Flow\nRemove 1 damage from one Persistent you control\n\n\n\n\n\n10.2 Power bands\nOne unit is one card, or up to 2 points of Flow, Strength, or damage.\n\nStandard. Affects one unit, has a cost, and can be used at most once per turn or once per Conflict. All Core templates are Standard.\nStrong. Affects two units, or has no cost.\n\nModules may create new templates in either band. Anything beyond Strong requires a Core amendment."
+  },
+  {
+    "objectID": "docs/core-engine.html#win-conditions",
+    "href": "docs/core-engine.html#win-conditions",
+    "title": "Flowhold Core Engine",
+    "section": "11. Win Conditions",
+    "text": "11. Win Conditions\nWhen a Stronghold reaches 0 Integrity, its owner loses and the game ends immediately. If both reach 0 at the same time, the game is a draw.\nIn a multi-module game, the Primary Module may supplement or replace this condition."
+  },
+  {
+    "objectID": "docs/core-engine.html#deckbuilding",
+    "href": "docs/core-engine.html#deckbuilding",
+    "title": "Flowhold Core Engine",
+    "section": "12. Deckbuilding",
+    "text": "12. Deckbuilding\n\nA deck has 40 to 60 cards. The Stronghold is not counted.\nA deck has at most 3 copies of a card, identified by name.\nCore cards may be included in any deck.\nFactions and other restrictions belong to Modules."
+  },
+  {
+    "objectID": "docs/core-engine.html#cross-module-rules",
+    "href": "docs/core-engine.html#cross-module-rules",
+    "title": "Flowhold Core Engine",
+    "section": "13. Cross-Module Rules",
+    "text": "13. Cross-Module Rules\nBefore the game, both players agree on one Primary Module, which governs win conditions, Module zones, and timing additions. In a Core-only game, the Core Engine is the Primary Module. Each player may also use cards from any Secondary Modules.\n\nUp to one quarter of a deck, rounded down, may come from Secondary Modules combined.\nA Module’s own deckbuilding restrictions apply only to that Module’s cards.\nCore properties and Core keywords work in every game.\nA Secondary Module’s keywords are inactive unless the Primary Module also defines them.\nA Secondary Module’s special card type is treated as a Persistent, unless its Module Spec names a different fallback type."
+  },
+  {
+    "objectID": "docs/core-engine.html#appendix-a-escalation-track",
+    "href": "docs/core-engine.html#appendix-a-escalation-track",
+    "title": "Flowhold Core Engine",
+    "section": "Appendix A: Escalation Track",
+    "text": "Appendix A: Escalation Track\n\n\n\nNotches marked\nBase Flow\n\n\n\n\n0\n3\n\n\n1\n4\n\n\n2\n5\n\n\n3\n6\n\n\n4\n7 (maximum)\n\n\n\nMark one notch the first time each Stronghold drops to or below 15, 10, and 5."
+  },
+  {
+    "objectID": "docs/core-engine.html#appendix-b-turn-summary",
+    "href": "docs/core-engine.html#appendix-b-turn-summary",
+    "title": "Flowhold Core Engine",
+    "section": "Appendix B: Turn Summary",
+    "text": "Appendix B: Turn Summary\nUpkeep. Ready your Persistents. Lose old Flow, gain Base Flow. Draw 2. Resolve start-of-turn effects.\nAction Window. Alternate: play a card, activate an ability, declare a Conflict (active player only), or pass. Two consecutive passes end the window.\nEnd Phase. Resolve end-of-turn effects. Discard down to 7.\nConflict. Declare and Commit attackers. Reactions. Assign defenders. The difference hits the Stronghold. Both sides divide their damage."
+  },
+  {
+    "objectID": "docs/core-engine.html#appendix-c-keywords",
+    "href": "docs/core-engine.html#appendix-c-keywords",
+    "title": "Flowhold Core Engine",
+    "section": "Appendix C: Keywords",
+    "text": "Appendix C: Keywords\n\n\n\nKeyword\nSummary\n\n\n\n\nAnchor\nCannot be targeted by the opponent’s effects\n\n\nBrace [N]\nPrevent the first N damage in each Conflict\n\n\nEcho\nExtra effect when put into the Discard\n\n\nGuard\nMust defend if you assign any defenders\n\n\nLinked [X]\nAttaches only to a Persistent with Type or Trait X\n\n\nSurge [N]\nExtra effect if your Integrity is N or lower\n\n\nSwift\nCan be played as a reaction\n\n\nVolatile\nGoes to the Void instead of the Discard"
+  },
+  {
+    "objectID": "docs/core-engine.html#appendix-d-changes-from-v0.1",
+    "href": "docs/core-engine.html#appendix-d-changes-from-v0.1",
+    "title": "Flowhold Core Engine",
+    "section": "Appendix D: Changes from v0.1",
+    "text": "Appendix D: Changes from v0.1\n\nName: the working title Universal LCG System is now Flowhold. The type of game is an expandable card game (ECG).\nAttacks: a Persistent cannot attack on the turn it entered play.\nConflict: both sides deal damage, and each player divides it. In v0.1 only the losing side took damage, in full on every card.\nFlow: it lasts until your next Upkeep, not until the End Phase.\nSetup: defined opening Hand (5) and a single redraw. The second player draws two extra cards, not one.\nEscalation: each Stronghold’s thresholds count separately. The appendix table now agrees with the rule.\nEmpty Archive: your Stronghold loses 1 Integrity for each card you cannot draw. In v0.1 there was no penalty, and some games never ended.\nReactions: limited to Swift cards and Reaction abilities, with a defined order. The optional second window is now a Module matter.\nStrongholds: Surge of Flow is now Flow Surge, to avoid confusion with the Surge keyword. Flow Surge and Mend have costs. Insight and Rally are limited to once per turn. Power bands have a defined unit.\nClarified: surplus Flow from pitching, Guard, Brace, the Stronghold Zone, and section references."
+  },
+  {
+    "objectID": "docs/set-0.html",
+    "href": "docs/set-0.html",
+    "title": "Flowhold Set 0",
+    "section": "",
+    "text": "Two ready-to-play 40-card decks and eight Strongholds, with no setting. With the Escalation Track and a turn summary card, the set is exactly 90 cards: ten sheets of nine."
+  },
+  {
+    "objectID": "docs/set-0.html#vanguard",
+    "href": "docs/set-0.html#vanguard",
+    "title": "Flowhold Set 0",
+    "section": "Vanguard",
+    "text": "Vanguard\nStronghold: The Open Road (Press). A fast deck. Play cheap Persistents, attack early, and spend your Flow every turn. Falling behind on Integrity switches on your Surge effects.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nQty\nName\nType\nCost\nFlow\nS/R\nTraits\nRules\n\n\n\n\nCORE-0-001\n3\nEager Runner\nPersistent\n1\n1\n2/1\nRunner\n\n\n\nCORE-0-002\n3\nLine Breaker\nPersistent\n2\n1\n3/2\nSoldier\n\n\n\nCORE-0-003\n3\nTorchbearer\nPersistent\n2\n1\n2/2\nSoldier\nEcho: Deal 1 damage to a Persistent.\n\n\nCORE-0-004\n3\nPathfinder\nPersistent\n3\n1\n3/3\nRunner\nAnchor.\n\n\nCORE-0-005\n3\nSiege Captain\nPersistent\n3\n1\n3/3\nSoldier\nSurge [10]: Draw one card.\n\n\nCORE-0-006\n3\nBattering Ram\nPersistent\n4\n2\n5/3\nStructure\n\n\n\nCORE-0-007\n3\nBanner Champion\nPersistent\n5\n1\n5/5\nSoldier\nBrace [1].\n\n\nCORE-0-008\n2\nLast Charge\nPersistent\n6\n1\n7/5\nSoldier\nVolatile.\n\n\nCORE-0-009\n3\nQuick Strike\nEvent\n1\n2\n\nTactic\nSwift. Deal 2 damage to a Persistent.\n\n\nCORE-0-010\n3\nBattle Cry\nEvent\n1\n2\n\nTactic\nSwift. Play only during a Conflict. Your side’s total Strength gets +3 in this Conflict.\n\n\nCORE-0-011\n3\nField Report\nEvent\n2\n1\n\nOrder\nDraw two cards.\n\n\nCORE-0-012\n3\nSharpened Edge\nModifier\n1\n1\n\nGear\nLinked [Soldier]. Attached Persistent gets +2 Strength.\n\n\nCORE-0-013\n2\nBreach\nEvent\n2\n2\n\nTactic\nDeal 2 damage to the opponent’s Stronghold. Surge [10]: Deal 2 more.\n\n\nCORE-0-014\n3\nSecond Wind\nEvent\n1\n1\n\nOrder\nReady one Committed Persistent you control."
+  },
+  {
+    "objectID": "docs/set-0.html#bastion",
+    "href": "docs/set-0.html#bastion",
+    "title": "Flowhold Set 0",
+    "section": "Bastion",
+    "text": "Bastion\nStronghold: The Long Wall (Fortify). A slow deck. Block with Guards, keep some Flow for reactions during the opponent’s turn, and win with large Persistents. Night Watch can enter play in the middle of a Conflict and defend at once.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nQty\nName\nType\nCost\nFlow\nS/R\nTraits\nRules\n\n\n\n\nCORE-0-015\n3\nGate Warden\nPersistent\n1\n1\n1/3\nKeeper\nGuard.\n\n\nCORE-0-016\n3\nWatchman\nPersistent\n2\n1\n2/3\nKeeper\n\n\n\nCORE-0-017\n3\nSignal Tower\nPersistent\n2\n1\n0/4\nStructure\nReaction, Commit this card: The attackers’ total Strength gets -2 in this Conflict.\n\n\nCORE-0-018\n3\nMason\nPersistent\n3\n2\n2/4\nKeeper\n1 Flow, Commit this card: Remove up to 2 damage from a Persistent you control.\n\n\nCORE-0-019\n3\nShield Bearer\nPersistent\n3\n2\n2/4\nKeeper\nGuard. Brace [1].\n\n\nCORE-0-020\n3\nStone Tower\nPersistent\n4\n2\n3/6\nStructure\nGuard.\n\n\nCORE-0-021\n3\nNight Watch\nPersistent\n4\n1\n3/4\nKeeper\nSwift.\n\n\nCORE-0-022\n3\nOld Guardian\nPersistent\n5\n1\n4/6\nKeeper\nAnchor. Brace [1].\n\n\nCORE-0-023\n2\nColossus\nPersistent\n6\n1\n6/8\nStructure\n\n\n\nCORE-0-024\n3\nFalling Stones\nEvent\n2\n2\n\nTactic\nSwift. Deal 3 damage to a Persistent.\n\n\nCORE-0-025\n3\nHold the Line\nEvent\n1\n2\n\nTactic\nSwift. Play only during a Conflict. Your side’s total Strength gets +3 in this Conflict.\n\n\nCORE-0-026\n3\nOld Records\nEvent\n2\n0\n\nOrder\nDraw one card. Echo: Draw one card.\n\n\nCORE-0-027\n3\nReinforced Plate\nModifier\n1\n1\n\nGear\nLinked [Keeper]. Attached Persistent gets +3 Resilience.\n\n\nCORE-0-028\n2\nCollapse\nEvent\n4\n2\n\nTactic\nVolatile. Deal 5 damage to a Persistent."
+  },
+  {
+    "objectID": "docs/set-0.html#strongholds",
+    "href": "docs/set-0.html#strongholds",
+    "title": "Flowhold Set 0",
+    "section": "Strongholds",
+    "text": "Strongholds\nEach has 20 Integrity and one ability from Core Engine Section 10.1.\n\n\n\nCode\nName\nAbility\n\n\n\n\nCORE-0-101\nThe Open Road\nPress\n\n\nCORE-0-102\nThe Long Wall\nFortify\n\n\nCORE-0-103\nThe Quiet Library\nInsight\n\n\nCORE-0-104\nThe Deep Spring\nFlow Surge\n\n\nCORE-0-105\nThe Drill Yard\nRally\n\n\nCORE-0-106\nThe Lost Archive\nRecall\n\n\nCORE-0-107\nThe Listening Post\nDisrupt\n\n\nCORE-0-108\nThe Healing House\nMend"
+  },
+  {
+    "objectID": "docs/set-0.html#test-notes",
+    "href": "docs/set-0.html#test-notes",
+    "title": "Flowhold Set 0",
+    "section": "Test notes",
+    "text": "Test notes\nResults of 4000 simulated games, Vanguard against Bastion:\n\nVanguard wins 47%, Bastion 53%.\nThe first player wins 49%.\nThe median game lasts 16 turns, counting both players. One game in ten lasts 27 turns or more.\n\nLimits of the test:\n\nThe bots are simple and look only one action ahead.\nThe bot uses Fortify after seeing the defenders, later than the rule allows. This slightly favors Bastion.\nOnly Press and Fortify were simulated. The other six Strongholds are untested.\nBastion against Bastion is slow: a median of 34 turns in a smaller test of 1000 games, run before two small cost changes to Vanguard cards.\n\nQuestions for human playtests:\n\nDo you ever choose to keep Flow for the opponent’s turn? Does it feel worthwhile?\nIs dividing damage quick and clear at the table?\nDo Quick Strike, Second Wind, and Hold the Line earn their place? The bots play them least."
+  }
+]
