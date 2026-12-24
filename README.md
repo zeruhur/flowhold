@@ -88,4 +88,4 @@ The icons in Horde and Hold come from [game-icons.net](https://game-icons.net) a
 
 Rules, cards, and documents are released under [CC BY-SA 4.0](LICENSE). The code in `print/`, `sim/`, and `tools/` is released under the [MIT License](LICENSE-CODE). The typefaces have their own license, the [SIL Open Font License](assets/fonts/OFL.txt): Barlow for the site and Set 0, Almendra and Alegreya for Horde and Hold.
 
-Design: Roberto Bisceglie, Zotiquest Games.
+Design: Roberto Bisceglie.
