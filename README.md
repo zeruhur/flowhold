@@ -4,20 +4,17 @@
 
 Flowhold is a modular card game engine for two players. The Core Engine has no setting. Community modules can add themes, factions, card types, and keywords, and cards from different modules can be played together. Everything is designed to be printed at home.
 
+Website: [zeruhur.icu/flowhold](https://zeruhur.icu/flowhold/)
+
 This is a draft for playtesting. Core Engine v0.2, Set 0 v0.1.
 
 ## Play it
 
-1. Print [the cards](dist/Flowhold_Set_0_Print_and_Play.pdf): ten A4 sheets, single-sided, at 100% scale. Cut along the grey borders. Use card stock, or sleeves with a playing card behind each printed card.
+1. Print [the cards](dist/Flowhold_Set_0_Print_and_Play.pdf): ten A4 sheets, single-sided, at 100% scale. Cut along the grey borders.
 2. Print [the quick rules](dist/Flowhold_Quick_Rules_Pocketmod.pdf): one A4 sheet, single-sided, at 100% scale.
 3. Find some small counters, such as coins, for Flow, damage, and Integrity.
 
-To fold the quick rules:
-
-1. Crease the sheet along every dashed line, then open it.
-2. Fold it in half, short side to short side. Cut along the solid black line, starting from the fold.
-3. Open the sheet and fold it in half lengthwise, with the text on the outside.
-4. Push the two short ends toward the center and close the booklet with the cover at the front.
+The [print and play page](https://zeruhur.icu/flowhold/docs/print-and-play.html) explains how to fold the booklet and prepare the cards.
 
 ## Read it
 
@@ -32,7 +29,9 @@ Open an issue and say which decks you used, who went first, who won, and how man
 
 | Path | Contents |
 |---|---|
-| `docs/` | Rules and card lists |
+| `docs/` | Rules, card lists, and the print and play page |
+| `index.qmd`, `_quarto.yml` | Website home page and configuration |
+| `assets/`, `_extensions/` | Website style, fonts, and PDF template |
 | `data/set-0.json` | Card data, used by the simulator and the print files |
 | `dist/` | PDFs ready to print |
 | `print/` | Script that builds the PDFs |
@@ -59,8 +58,12 @@ python3 print/build.py
 
 To use a browser that is already installed, skip the second command and set `CHROME` to its path.
 
+## Website
+
+The site uses [Quarto](https://quarto.org) and the [quarto_website](https://github.com/zeruhur/quarto_website) template. Each push to `main` rebuilds it and publishes it to the `gh-pages` branch. The rules and Set 0 are also exported as PDF, Word, OpenDocument, and EPUB files. To preview it on your computer, run `quarto preview`.
+
 ## License
 
-Rules, cards, and documents are released under [CC BY-SA 4.0](LICENSE). The code in `print/`, `sim/`, and `tools/` is released under the [MIT License](LICENSE-CODE). The PDFs embed the Barlow typeface, which has its own license, the SIL Open Font License.
+Rules, cards, and documents are released under [CC BY-SA 4.0](LICENSE). The code in `print/`, `sim/`, and `tools/` is released under the [MIT License](LICENSE-CODE). The Barlow typeface, used in the PDFs and stored in `assets/fonts/`, has its own license, the [SIL Open Font License](assets/fonts/OFL.txt).
 
 Design: Roberto Bisceglie, Zotiquest Games.

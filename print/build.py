@@ -110,4 +110,9 @@ with sync_playwright() as p:
     for h,o,w,hh in(('cards','Flowhold_Set_0_Print_and_Play','210mm','297mm'),('pocket','Flowhold_Quick_Rules_Pocketmod','297mm','210mm')):
         g=b.new_page();g.goto(f'file://{os.getcwd()}/{h}.html');g.evaluate('document.fonts.ready')
         print(h,g.evaluate('''()=>{const o=[];document.querySelectorAll('.card').forEach(c=>{const t=c.querySelector('.tx'),s=c.querySelector('.sr');if(!t)return;const n=c.querySelector('.nm');const l=[...t.children].pop();const lb=l?l.getBoundingClientRect().bottom:0;if(c.scrollHeight>c.clientHeight+1||n.getBoundingClientRect().height>30||t.scrollHeight>t.clientHeight+1||(s&&lb>s.getBoundingClientRect().top))o.push(n.textContent)});document.querySelectorAll('section').forEach((s,i)=>{const pad=s.clientHeight-22;if(s.scrollHeight>s.clientHeight+1)o.push('sec'+i);const k=[...s.children].filter(x=>x.tagName!='S');const e=k[k.length-1];o.push(i+':'+Math.round((e.offsetTop+e.offsetHeight)/s.clientHeight*100)+'%')});return [...new Set(o)]}'''))
+        if h=='cards':
+            os.makedirs('../docs/assets/cards',exist_ok=True)
+            z=b.new_page(device_scale_factor=2);z.goto(f'file://{os.getcwd()}/{h}.html');z.evaluate('document.fonts.ready')
+            for n in ('Pathfinder','Battering Ram','Night Watch','The Long Wall'):
+                z.locator('.card').filter(has_text=n).first.screenshot(path=f"../docs/assets/cards/{n.lower().replace(' ','-')}.png")
         g.pdf(path=f'../dist/{o}.pdf',width=w,height=hh,print_background=True,prefer_css_page_size=True)

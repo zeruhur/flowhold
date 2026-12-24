@@ -1,12 +1,29 @@
-# Flowhold
-
-*An Open Expandable Card Game Engine*
-
-## Core Engine, Draft v0.2
+---
+title: "Flowhold Core Engine"
+subtitle: "An Open Expandable Card Game Engine"
+author: "Roberto Bisceglie"
+version: "0.2, draft"
+lang: en
+license: "CC BY-SA 4.0"
+cover-logo: assets/logo.svg
+format:
+  html: {}
+  typst:
+    toc: true
+    toc-depth: 2
+    font-paths: ../assets/fonts
+    template: ../_extensions/typst-template.typ
+    template-partials:
+      - ../_extensions/typst-show.typ
+  docx:
+    toc: true
+  odt:
+    toc: true
+  epub:
+    toc: true
+---
 
 *Released under Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). You are free to share and adapt this material for any purpose, provided you credit the original authors and release derivatives under the same license.*
-
----
 
 ## 1. Design Principles
 
@@ -23,8 +40,6 @@ Flowhold is a modular, expandable card game engine for two players, designed for
 - Module content is additive. A Module overrides a Core rule only through a formal Core amendment or where this document explicitly allows it.
 - Any two sets that comply with the Core Engine and their Module Specs can be combined in play.
 - All official templates are released in open formats. Every card set includes an ink-light version (black and white, minimal fill areas) for home printing.
-
----
 
 ## 2. Glossary
 
@@ -54,8 +69,6 @@ Flowhold is a modular, expandable card game engine for two players, designed for
 
 **Volatile.** If this card would be put into the Discard for any reason, put it into the Void instead.
 
----
-
 ## 3. Zones
 
 Each player has their own Field, Hand, Archive, Discard, and Stronghold Zone. The Void is shared.
@@ -74,8 +87,6 @@ Each player has their own Field, Hand, Archive, Discard, and Stronghold Zone. Th
 
 Each Module may add one zone of its own. In games where that Module is not Primary, the zone does not exist.
 
----
-
 ## 4. Card Types
 
 **Persistent.** Played to the Field, Ready. It stays until something removes it. It has Strength and Resilience.
@@ -87,8 +98,6 @@ Each Module may add one zone of its own. In games where that Module is not Prima
 **Module Type.** Each Module may define one additional card type of its own. In Core-only games this type is not used. See Section 13.
 
 Modules may define subtypes freely. A further base type requires a Core amendment.
-
----
 
 ## 5. Card Anatomy
 
@@ -109,8 +118,6 @@ Modules may define subtypes freely. A further base type requires a Core amendmen
 **Flow Value limit.** A Persistent's Flow Value cannot exceed half its Cost, rounded up. Events and Modifiers may have a Flow Value up to 2 regardless of Cost, or up to half their Cost, rounded up, if that is higher.
 
 **Set Code.** Core cards use CORE as their Module ID. Example: CORE-0-001 is card 1 of Set 0.
-
----
 
 ## 6. Resource System
 
@@ -134,8 +141,6 @@ The Escalation Track is a shared card with four notches. Each Stronghold has thr
 ### Pitching
 
 When you pay a Flow cost, you may discard any number of other cards from your Hand. Each pitched card contributes its Flow Value to that payment. Flow from pitching that exceeds the cost is lost.
-
----
 
 ## 7. Setup and Turn Structure
 
@@ -173,8 +178,6 @@ When both players pass consecutively, the Action Window ends.
 1. End-of-turn effects resolve in the order the active player chooses.
 2. If the active player has more than 7 cards in Hand, they discard down to 7.
 
----
-
 ## 8. Conflict
 
 ### 1. Declare attackers
@@ -208,8 +211,6 @@ Damage on a Persistent accumulates and does not go away at the end of the turn. 
 
 Ada attacks with a 3/3 and a 4/4. Bruno defends with a 2/5. The totals are 7 and 2, so Bruno's Stronghold loses 5 Integrity. Ada deals 7 damage to the 2/5, which is discarded. Bruno divides 2 damage and puts both on the 3/3. It survives with 2 damage, one short of its Resilience.
 
----
-
 ## 9. Reaction Windows
 
 A Reaction Window opens after a player plays a card, activates an ability, or declares a Conflict, and before that action resolves.
@@ -221,8 +222,6 @@ A Reaction Window opens after a player plays a card, activates an ability, or de
 - When the window closes, reactions resolve from last to first. The original action then resolves.
 
 A Module may add a second Reaction Window to Conflicts, between assigning defenders and comparing Strength.
-
----
 
 ## 10. Strongholds
 
@@ -254,15 +253,11 @@ One **unit** is one card, or up to 2 points of Flow, Strength, or damage.
 
 Modules may create new templates in either band. Anything beyond Strong requires a Core amendment.
 
----
-
 ## 11. Win Conditions
 
 When a Stronghold reaches 0 Integrity, its owner loses and the game ends immediately. If both reach 0 at the same time, the game is a draw.
 
 In a multi-module game, the Primary Module may supplement or replace this condition.
-
----
 
 ## 12. Deckbuilding
 
@@ -270,8 +265,6 @@ In a multi-module game, the Primary Module may supplement or replace this condit
 - A deck has at most 3 copies of a card, identified by name.
 - Core cards may be included in any deck.
 - Factions and other restrictions belong to Modules.
-
----
 
 ## 13. Cross-Module Rules
 
@@ -282,8 +275,6 @@ Before the game, both players agree on one **Primary Module**, which governs win
 - Core properties and Core keywords work in every game.
 - A Secondary Module's keywords are inactive unless the Primary Module also defines them.
 - A Secondary Module's special card type is treated as a Persistent, unless its Module Spec names a different fallback type.
-
----
 
 ## Appendix A: Escalation Track
 
@@ -333,6 +324,3 @@ Mark one notch the first time each Stronghold drops to or below 15, 10, and 5.
 - **Strongholds:** Surge of Flow is now Flow Surge, to avoid confusion with the Surge keyword. Flow Surge and Mend have costs. Insight and Rally are limited to once per turn. Power bands have a defined unit.
 - **Clarified:** surplus Flow from pitching, Guard, Brace, the Stronghold Zone, and section references.
 
----
-
-*Flowhold, Core Engine Draft v0.2. Zotiquest Games. CC BY-SA 4.0.*
