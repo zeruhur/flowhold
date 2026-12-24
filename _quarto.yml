@@ -25,6 +25,8 @@ website:
         href: docs/core-engine.md
       - text: "Set 0"
         href: docs/set-0.md
+      - text: "Horde and Hold"
+        href: docs/horde-and-hold.md
     right:
       - icon: github
         href: https://github.com/zeruhur/flowhold

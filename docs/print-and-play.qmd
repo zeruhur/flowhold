@@ -5,12 +5,14 @@ format-links: false
 
 You need a printer, scissors or a cutter, and some small counters.
 
-| File | Paper | Contents |
-|---|---|---|
-| [Set 0 cards (PDF)](../dist/Flowhold_Set_0_Print_and_Play.pdf) | 10 A4 sheets | Two 40-card decks, eight Strongholds, the Escalation Track, and a turn summary |
-| [Quick rules (PDF)](../dist/Flowhold_Quick_Rules_Pocketmod.pdf) | 1 A4 sheet | An eight-page booklet to fold |
+There are two versions of the same game. The rules, numbers, and effects are identical, so choose the one you like.
 
-Both files are black and white and use little ink.
+| Version | Cards (10 A4 sheets) | Quick rules (1 A4 sheet) |
+|---|---|---|
+| **Set 0**, no setting | [Cards (PDF)](../dist/Flowhold_Set_0_Print_and_Play.pdf) | [Booklet (PDF)](../dist/Flowhold_Quick_Rules_Pocketmod.pdf) |
+| **Horde and Hold**, fantasy | [Cards (PDF)](../dist/Flowhold_Horde_and_Hold_Print_and_Play.pdf) | [Booklet (PDF)](../dist/Flowhold_Horde_and_Hold_Quick_Rules_Pocketmod.pdf) |
+
+Each card file has two 40-card decks, eight Strongholds, the Escalation Track, and a turn summary. All files are black and white and use little ink.
 
 ## Cards
 
@@ -32,7 +34,7 @@ Use coins, beads, or anything small to track Flow, damage, and Integrity. Each S
 
 ## Start a game
 
-One player takes **Vanguard** with The Open Road. The other takes **Bastion** with The Long Wall. The quick rules cover the setup. The [Core Engine](core-engine.md) has the complete rules.
+With Set 0, one player takes **Vanguard** with The Open Road and the other takes **Bastion** with The Long Wall. With Horde and Hold, use the **Horde** with The Goblin Camp and the **Hold** with The Mountain Gate. The quick rules cover the setup. The [Core Engine](core-engine.md) has the complete rules.
 
 ## Tell us how it went
 
