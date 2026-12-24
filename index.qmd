@@ -55,6 +55,19 @@ The starter set: Vanguard attacks early, Bastion defends and reacts. It also inc
 
 :::
 
+## Horde and Hold
+
+Do you prefer goblins and dwarves? This is the same game with a fantasy flavor. Every number and effect is identical to Set 0.
+
+::: {.card-row}
+![](docs/assets/cards/goblin-stalker.png){fig-alt="Goblin Stalker, a Persistent with Strength 3 and Resilience 3"}
+![](docs/assets/cards/orc-warlord.png){fig-alt="Orc Warlord, a Persistent with Strength 5 and Resilience 5"}
+![](docs/assets/cards/tunnel-fighter.png){fig-alt="Tunnel Fighter, a Persistent with the Swift keyword"}
+![](docs/assets/cards/the-mountain-gate.png){fig-alt="The Mountain Gate, a Stronghold with the Fortify ability"}
+:::
+
+[See the fantasy cards](docs/horde-and-hold.md)
+
 ## Help test it
 
 Flowhold is a draft. Bots have played thousands of games with it, but simple bots cannot say whether it is fun. If you play a game, [open an issue](https://github.com/zeruhur/flowhold/issues) and say which decks you used, who went first, who won, and how many turns it took.

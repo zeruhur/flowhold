@@ -1,5 +1,7 @@
-"""Check data/set-0.json against the Core Engine limits and docs/set-0.md."""
+"""Check data/set-0.json against the Core Engine limits and docs/set-0.md.
+Also check that the Horde and Hold document is up to date."""
 import json, os
+from make_theme_doc import render
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 data = json.load(open("data/set-0.json", encoding="utf-8"))
 doc = open("docs/set-0.md", encoding="utf-8").read()
@@ -19,5 +21,7 @@ for c in data["cards"]:
 for name, n in decks.items():
     if not 40 <= n <= 60:
         errors.append(f"{name}: {n} cards")
+if open("docs/horde-and-hold.md", encoding="utf-8").read() != render():
+    errors.append("docs/horde-and-hold.md is out of date: run tools/make_theme_doc.py")
 print("\n".join(errors) or f"OK: {len(data['cards'])} cards, decks {decks}")
 raise SystemExit(bool(errors))
