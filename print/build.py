@@ -1,16 +1,17 @@
 # Builds the cards and quick rules of each set in dist/ from data/. See README.md.
-# python3 print/build.py [set-0 | horde-and-hold]
-import math,os,random,re,subprocess,sys
+# python3 print/build.py [set name, such as set-0 or horde-and-hold]
+import io,math,os,random,re,subprocess,sys
+from PIL import Image
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0,'../tools')
-from sets import load
-SETS=['set-0','horde-and-hold']
+from sets import flavors,load
+SETS=['set-0']+flavors()
 if len(sys.argv)<2:
     for s in SETS:subprocess.run([sys.executable,'build.py',s],check=True)
     raise SystemExit
 SET=sys.argv[1];d=load(SET);TH='base' in d
 F=''.join(f"@font-face{{font-family:{fam};font-weight:{w};font-style:{st};src:url(node_modules/@fontsource/{pk}/files/{pk}-latin-{w}-{st}.woff2)}}" for fam,pk,w,st in [("B","barlow",400,"normal"),("B","barlow",400,"italic"),("B","barlow",600,"normal"),("B","barlow",700,"normal"),("C","barlow-condensed",600,"normal"),("C","barlow-condensed",700,"normal")])
-if TH:F=''.join(f"@font-face{{font-family:{fam};font-weight:{w};font-style:{st};src:url(node_modules/@fontsource/{pk}/files/{pk}-latin-{w}-{st}.woff2)}}" for fam,pk,w,st in [("B","alegreya",400,"normal"),("B","alegreya",400,"italic"),("B","alegreya",600,"normal"),("B","alegreya",700,"normal"),("C","almendra",700,"normal")])
+if TH:F=''.join(f"@font-face{{font-family:{fam};font-weight:{w};font-style:{st};src:url(node_modules/@fontsource/{pk}/files/{pk}-latin-{w}-{st}.woff2)}}" for fam,pk,w,st in [("B",d["fonts"]["body"],400,"normal"),("B",d["fonts"]["body"],400,"italic"),("B",d["fonts"]["body"],600,"normal"),("B",d["fonts"]["body"],700,"normal"),("C",d["fonts"]["title"],700,"normal")])
 def icon(name):
     p=re.findall(r'<path[^>]*? d="([^"]+)"',open(f'../assets/icons/{name}.svg').read())
     p=[x for x in p if not x.startswith('M0 0h512v512H0z')];assert p,name
@@ -106,14 +107,14 @@ if TH:css+='''.card{border-color:#999}.card::before{content:"";position:absolute
 open('cards.html','w').write(f'<meta charset=utf-8><title>Flowhold, {d["title"]}</title><style>{css}</style>'+''.join(f'<div class=pg>{"".join(cards[i:i+9])}{tick}</div>' for i in range(0,90,9)))
 # pocketmod: A4 landscape. top row rotated: 5 4 3 2, bottom row: 6 7 8 1
 kw=[("Anchor","The opponent's effects cannot target it."),("Brace [N]","Prevent the first N damage in each Conflict."),("Echo","Extra effect when it goes to the Discard, even if pitched."),("Guard","Must defend if you assign any defenders."),("Linked [X]","Attach only to a Persistent with Type or Trait X."),("Surge [N]","Extra effect if your Integrity is N or lower."),("Swift","Can be played as a reaction."),("Volatile","Goes to the Void, not the Discard.")]
-pp={1:f'<div class=cv><small>Core Engine v0.2</small><h1>Flowhold</h1><p>{d["title"] if TH else "An Open Expandable<br>Card Game Engine"}</p>{icon("delapouite/spiked-dragon-head") if TH else art("S",6,1)}<h2>Quick Rules</h2><p>Two players. Use the {d["title"]} starter decks.</p></div>',
+pp={1:f'<div class=cv><small>Core Engine v0.2</small><h1>Flowhold</h1><p>{d["title"] if TH else "An Open Expandable<br>Card Game Engine"}</p>{icon(d["cover"]) if TH else art("S",6,1)}<h2>Quick Rules</h2><p>Two players. Use the {d["title"]} starter decks.</p></div>',
 2:'''<h3>Goal and setup</h3><p>Reduce the opponent's Stronghold to <b>0 Integrity</b>.</p><p>You need a deck and a Stronghold each, the Escalation Track, and small counters for Flow, damage, and Integrity.</p><ol><li>Put your Stronghold in front of you: <b>20 Integrity</b>. Set Base Flow to 3.</li><li>Shuffle your deck. This is your <b>Archive</b>. Draw <b>5</b> cards.</li><li>Once, you may shuffle your whole Hand back and draw 5 again.</li><li>Choose the first player at random. The second player draws <b>2 extra</b> cards in their first Upkeep.</li></ol><p>'''+' '.join(f"<b>{k}</b> uses {d['strongholds'][i]['name']}." for i,k in enumerate(dict.fromkeys(c['deck'] for c in d['cards'])))+'</p>',
 3:'''<h3>Cards</h3><p><b>Circle:</b> Cost, the Flow you pay.<br><b>Diamond:</b> Flow Value, the Flow it gives when pitched.<br><b>STR:</b> Strength, damage dealt.<br><b>RES:</b> Resilience, damage needed to remove it.</p><p><b>Persistent.</b> Stays on the Field.<br><b>Event.</b> Resolves, then goes to the Discard.<br><b>Modifier.</b> Attaches to a card. It leaves play with that card.</p><p><b>Ready:</b> upright, can be used.<br><b>Committed:</b> turned sideways, already used.</p><p><b>Discard:</b> face-up pile.<br><b>Void:</b> out of the game.</p>''',
 4:'''<h3>Flow</h3><p>In your Upkeep, lose old Flow and gain <b>Base Flow</b>. It lasts until your next Upkeep, so you can save some for the opponent's turn.</p><p><b>Pitch.</b> When you pay Flow, you may discard other cards from your Hand. Each adds its Flow Value. Any excess is lost.</p><h3>Escalation</h3><p>The first time <b>each</b> Stronghold drops to or below <b>15, 10, and 5</b>, move the track one step. Both players get +1 Base Flow from their next Upkeep. The maximum is 7.</p><h3>Empty Archive</h3><p>Lose 1 Integrity for each card you cannot draw.</p>''',
 5:'''<h3>Your turn</h3><p><b>1. Upkeep.</b> Ready your Persistents. Reset Flow. Draw <b>2</b>. Resolve start-of-turn effects.</p><p><b>2. Action Window.</b> You go first, then players alternate one action each:</p><ul><li>play a card</li><li>activate an ability</li><li>declare a Conflict (only on your own turn)</li><li>pass</li></ul><p>You may act again after passing. Two passes in a row end the window.</p><p><b>3. End Phase.</b> Resolve end-of-turn effects. Discard down to <b>7</b> cards.</p><p class=bx>Your opponent acts during your turn too. Watch their unspent Flow.</p>''',
 6:'''<h3>Conflict</h3><ol><li><b>Attack.</b> Commit one or more Ready Persistents. A Persistent <b>cannot attack on the turn it entered play</b>.</li><li><b>React.</b> See the next page.</li><li><b>Defend.</b> The defender assigns any Ready Persistents, or none. Defending does not Commit them.</li><li><b>Compare total Strength.</b> With no defenders, the Stronghold loses the attackers' total. Otherwise it loses only the attackers' excess, if any.</li><li><b>Deal damage.</b> If there are defenders, each side divides damage equal to its total among the enemy cards, at the same time.</li></ol><p>Damage stays. When damage equals or exceeds Resilience, the card goes to the Discard.</p>''',
 7:'''<h3>Reactions</h3><p>After a card, ability, or Conflict is declared, the <b>opponent</b> may react first. Then alternate until both decline.</p><p>Use only <b>Swift</b> cards and <b>Reaction</b> abilities, and pay as normal. The last reaction resolves first. The original action resolves at the end.</p><h3>Example</h3><p>Ada attacks with a 3/3 and a 4/4. Bruno defends with a 2/5. Totals: <b>7 against 2</b>.</p><p>Bruno's Stronghold loses 5. Ada's 7 damage removes the 2/5. Bruno puts his 2 damage on the 3/3, which survives with 1 Resilience left.</p>''',
-8:'<h3>Keywords</h3><dl>'+''.join(f'<div><dt>{a}.</dt> <dd>{b}</dd></div>' for a,b in kw)+'</dl><p class=cr>Design: Roberto Bisceglie. Zotiquest Games. CC BY-SA 4.0. Draft for playtesting.'+(' Cover icon by Delapouite, game-icons.net, CC BY 3.0.' if TH else '')+'</p>'}
+8:'<h3>Keywords</h3><dl>'+''.join(f'<div><dt>{a}.</dt> <dd>{b}</dd></div>' for a,b in kw)+'</dl><p class=cr>Design: Roberto Bisceglie. Zotiquest Games. CC BY-SA 4.0. Draft for playtesting.'+(f" Cover icon by {d['authors'][d['cover'].split('/')[0]]}, game-icons.net, CC BY 3.0." if TH else '')+'</p>'}
 cell=lambda n,r:f'<section class="{"r" if r else ""}">{pp[n]}{"" if n==1 else f"<s>{n}</s>"}</section>'
 pcss=F+'''@page{size:297mm 210mm;margin:0}*{box-sizing:border-box;margin:0;padding:0}body{width:297mm;height:210mm;font:8.8pt/1.2 B;position:relative;overflow:hidden;display:grid;grid-template-columns:repeat(4,74.25mm);grid-template-rows:repeat(2,105mm)}
 section{padding:7mm 7mm 6mm;position:relative;overflow:hidden}.r{transform:rotate(180deg)}h3{font:700 13pt/1 C;border-bottom:.3mm solid #000;padding-bottom:.8mm;margin-bottom:1.5mm}p+h3{margin-top:2.4mm}p,ol,ul{margin-bottom:1.5mm}ol,ul{padding-left:3.8mm}li{margin-bottom:.8mm}s{position:absolute;bottom:4mm;right:7mm;text-decoration:none;font:600 8pt/1 C}
@@ -125,12 +126,17 @@ open('pocket.html','w').write(f'<meta charset=utf-8><title>Flowhold, Quick Rules
 from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path=os.environ.get('CHROME') or None,args=['--no-sandbox','--allow-file-access-from-files'])
-    for h,o,w,hh in(('cards',f"Flowhold_{d['title'].replace(' ','_')}_Print_and_Play",'210mm','297mm'),('pocket','Flowhold_'+('Horde_and_Hold_' if TH else '')+'Quick_Rules_Pocketmod','297mm','210mm')):
+    for h,o,w,hh in(('cards',f"Flowhold_{d['title'].replace(' ','_')}_Print_and_Play",'210mm','297mm'),('pocket','Flowhold_'+(d['title'].replace(' ','_')+'_' if TH else '')+'Quick_Rules_Pocketmod','297mm','210mm')):
         g=b.new_page();g.goto(f'file://{os.getcwd()}/{h}.html');g.evaluate('document.fonts.ready')
         print(SET,h,g.evaluate('''()=>{const o=[];document.querySelectorAll('.card').forEach(c=>{const t=c.querySelector('.tx'),s=c.querySelector('.sr');if(!t)return;const n=c.querySelector('.nm');const l=[...t.children].pop();const lb=l?l.getBoundingClientRect().bottom:0;if(c.scrollHeight>c.clientHeight+1||n.getBoundingClientRect().height>30||t.scrollHeight>t.clientHeight+1||(s&&lb>s.getBoundingClientRect().top))o.push(n.textContent)});document.querySelectorAll('section').forEach((s,i)=>{const pad=s.clientHeight-22;if(s.scrollHeight>s.clientHeight+1)o.push('sec'+i);const k=[...s.children].filter(x=>x.tagName!='S');const e=k[k.length-1];o.push(i+':'+Math.round((e.offsetTop+e.offsetHeight)/s.clientHeight*100)+'%')});return [...new Set(o)]}'''))
         if h=='cards':
             os.makedirs('../docs/assets/cards',exist_ok=True)
             z=b.new_page(device_scale_factor=2);z.goto(f'file://{os.getcwd()}/{h}.html');z.evaluate('document.fonts.ready')
-            for n in (('Goblin Stalker','Orc Warlord','Tunnel Fighter','The Mountain Gate') if TH else ('Pathfinder','Battering Ram','Night Watch','The Long Wall')):
-                z.locator('.card').filter(has_text=n).first.screenshot(path=f"../docs/assets/cards/{n.lower().replace(' ','-')}.png")
+            seen=set()
+            for e in z.locator('.card').all():
+                code=re.search(r'[A-Z]+-\d-\d{3}',e.inner_text())[0].lower()
+                if code in seen:continue
+                seen.add(code)
+                im=Image.open(io.BytesIO(e.screenshot())).convert('L').quantize(16)
+                im.save(f'../docs/assets/cards/{code}.png',optimize=True)
         g.pdf(path=f'../dist/{o}.pdf',width=w,height=hh,print_background=True,prefer_css_page_size=True)

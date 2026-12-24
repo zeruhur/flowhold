@@ -7,6 +7,7 @@ project:
     - "docs/**/*.qmd"
   resources:
     - "dist/*.pdf"
+    - "docs/assets/cards/*.png"
 
 website:
   title: "Flowhold"
@@ -16,6 +17,8 @@ website:
   repo-actions: [issue]
 
   navbar:
+    logo: docs/assets/logo.svg
+    logo-alt: ""
     left:
       - text: "Home"
         href: index.qmd
@@ -23,10 +26,10 @@ website:
         href: docs/print-and-play.qmd
       - text: "Core Engine"
         href: docs/core-engine.md
-      - text: "Set 0"
+      - text: "Universal set"
         href: docs/set-0.md
-      - text: "Horde and Hold"
-        href: docs/horde-and-hold.md
+      - text: "Flavors"
+        href: docs/flavors.qmd
     right:
       - icon: github
         href: https://github.com/zeruhur/flowhold
@@ -43,6 +46,7 @@ brand: _brand.yml
 filters:
   - _extensions/gfm-callout.lua
   - _extensions/typst-pagebreak-h1.lua
+  - _extensions/card-gallery.lua
 
 format:
   html:
@@ -51,6 +55,8 @@ format:
       dark: [darkly, assets/custom.scss]
     toc: true
     toc-depth: 3
+    title-block-banner: "#12505C"
+    title-block-banner-color: "#FFFFFF"
     include-in-header: assets/fonts.html
     include-after-body: assets/format-links-top.html
     format-links:

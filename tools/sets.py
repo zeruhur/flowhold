@@ -1,5 +1,5 @@
-"""Load a card set. A themed set takes numbers and effects from its base set
-and changes only names, traits, icons, and flavor text."""
+"""Load a card set. A flavor takes numbers and effects from the universal set
+(its base) and changes only names, traits, icons, and flavor text."""
 import json, os, re
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
@@ -8,6 +8,11 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 def read(name):
     with open(os.path.join(ROOT, "data", name + ".json"), encoding="utf-8") as f:
         return json.load(f)
+
+
+def flavors():
+    names = sorted(f[:-5] for f in os.listdir(os.path.join(ROOT, "data")) if f.endswith(".json"))
+    return [n for n in names if "base" in read(n)]
 
 
 def load(name):
