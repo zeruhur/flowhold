@@ -38,7 +38,7 @@ website:
   favicon: docs/assets/logo.svg
 
   page-footer:
-    left: "Design: Roberto Bisceglie, [Zotiquest Games](https://zotiquestgames.com). Rules and cards: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    left: "Design: Roberto Bisceglie. Rules and cards: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
     right: "Built with [Quarto](https://quarto.org)"
 
 brand: _brand.yml
