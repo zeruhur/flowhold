@@ -68,6 +68,8 @@ main.content > section, main section.level2 { margin-top: 2.5rem; }
 
 main.home, #quarto-content:has(main.home) { margin-top: 0 !important; padding-top: 0 !important; }
 
+main.home > #title-block-header { display: none; } // empty here, but its margin leaves a gap
+
 // Home: the name splits where the two decks meet
 .hero {
   background: linear-gradient(90deg, $saffron 50%, $teal 50%);
