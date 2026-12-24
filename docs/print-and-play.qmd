@@ -1,0 +1,39 @@
+---
+title: "Print and Play"
+format-links: false
+---
+
+You need a printer, scissors or a cutter, and some small counters.
+
+| File | Paper | Contents |
+|---|---|---|
+| [Set 0 cards (PDF)](../dist/Flowhold_Set_0_Print_and_Play.pdf) | 10 A4 sheets | Two 40-card decks, eight Strongholds, the Escalation Track, and a turn summary |
+| [Quick rules (PDF)](../dist/Flowhold_Quick_Rules_Pocketmod.pdf) | 1 A4 sheet | An eight-page booklet to fold |
+
+Both files are black and white and use little ink.
+
+## Cards
+
+1. Print single-sided at 100% scale. Do not use "Fit to page".
+2. Cut along the grey borders. The marks in the margins help you line up a ruler.
+3. Use card stock, or put each card in a sleeve with a playing card behind it. The cards are 63 × 88 mm.
+
+## Quick rules booklet
+
+1. Print single-sided at 100% scale.
+2. Crease the sheet along every dashed line, then open it.
+3. Fold it in half, short side to short side. Cut along the solid black line, starting from the fold.
+4. Open the sheet and fold it in half lengthwise, with the text on the outside.
+5. Push the two short ends toward the center and close the booklet with the cover at the front.
+
+## Counters
+
+Use coins, beads, or anything small to track Flow, damage, and Integrity. Each Stronghold card has its Integrity track printed on it.
+
+## Start a game
+
+One player takes **Vanguard** with The Open Road. The other takes **Bastion** with The Long Wall. The quick rules cover the setup. The [Core Engine](core-engine.md) has the complete rules.
+
+## Tell us how it went
+
+[Open an issue](https://github.com/zeruhur/flowhold/issues) with the decks you used, who went first, who won, and how many turns the game took. The most useful question right now: did anyone choose to keep Flow for the opponent's turn, and did it feel worthwhile?

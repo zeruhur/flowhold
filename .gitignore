@@ -2,3 +2,24 @@ node_modules/
 print/*.html
 __pycache__/
 .DS_Store
+# Quarto output and cache
+/.quarto/
+/_site/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+**/*.quarto_ipynb

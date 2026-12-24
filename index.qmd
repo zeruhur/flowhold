@@ -1,0 +1,60 @@
+---
+pagetitle: "Flowhold"
+description: "An open expandable card game engine to print and play at home"
+page-layout: full
+format:
+  html:
+    toc: false
+format-links: false
+---
+
+::: {.text-center .py-4}
+![](docs/assets/logo.svg){width="110px" fig-alt="" fig-align="center"}
+
+# [Flowhold]{.display-3 .fw-bold}
+
+[An Open Expandable Card Game Engine]{.lead}
+
+Two players, two decks, ten sheets of paper.
+
+[Print and play](docs/print-and-play.qmd){.btn .btn-dark .btn-lg .mt-2}
+:::
+
+::: {.card-row}
+![](docs/assets/cards/pathfinder.png){fig-alt="Pathfinder, a Persistent with Strength 3 and Resilience 3"}
+![](docs/assets/cards/battering-ram.png){fig-alt="Battering Ram, a Persistent with Strength 5 and Resilience 3"}
+![](docs/assets/cards/night-watch.png){fig-alt="Night Watch, a Persistent with the Swift keyword"}
+![](docs/assets/cards/the-long-wall.png){fig-alt="The Long Wall, a Stronghold with the Fortify ability"}
+:::
+
+## How it plays
+
+Each player defends a Stronghold with 20 Integrity. You pay for cards with Flow, and any card in your hand can be discarded to get a little more. Your Flow lasts through your opponent's turn, so every turn asks the same question: spend it now, or hold some back to react?
+
+When a Stronghold is damaged, both players start to receive more Flow. The game speeds up as it gets closer to the end.
+
+## What is here
+
+::: {.grid .py-2}
+
+::: {.g-col-12 .g-col-md-6}
+### Core Engine
+
+The complete rules. They have no setting. Community modules can add themes, factions, card types, and keywords, and cards from different modules can be played together.
+
+[Read the rules](docs/core-engine.md)
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### Set 0
+
+The starter set: Vanguard attacks early, Bastion defends and reacts. It also includes eight Strongholds and the questions that need an answer from playtesters.
+
+[See the cards](docs/set-0.md)
+:::
+
+:::
+
+## Help test it
+
+Flowhold is a draft. Bots have played thousands of games with it, but simple bots cannot say whether it is fun. If you play a game, [open an issue](https://github.com/zeruhur/flowhold/issues) and say which decks you used, who went first, who won, and how many turns it took.

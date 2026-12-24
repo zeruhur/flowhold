@@ -1,8 +1,27 @@
-# Flowhold
-
-## Set 0, Draft v0.1
-
-*Starter set for Core Engine v0.2. CC BY-SA 4.0. Zotiquest Games.*
+---
+title: "Flowhold Set 0"
+subtitle: "The Starter Set"
+author: "Roberto Bisceglie"
+version: "0.1, for Core Engine v0.2"
+lang: en
+license: "CC BY-SA 4.0"
+cover-logo: assets/logo.svg
+format:
+  html: {}
+  typst:
+    toc: true
+    toc-depth: 2
+    font-paths: ../assets/fonts
+    template: ../_extensions/typst-template.typ
+    template-partials:
+      - ../_extensions/typst-show.typ
+  docx:
+    toc: true
+  odt:
+    toc: true
+  epub:
+    toc: true
+---
 
 Two ready-to-play 40-card decks and eight Strongholds, with no setting. With the Escalation Track and a turn summary card, the set is exactly 90 cards: ten sheets of nine.
 
@@ -11,7 +30,7 @@ Two ready-to-play 40-card decks and eight Strongholds, with no setting. With the
 **Stronghold:** The Open Road (Press). A fast deck. Play cheap Persistents, attack early, and spend your Flow every turn. Falling behind on Integrity switches on your Surge effects.
 
 | Code | Qty | Name | Type | Cost | Flow | S/R | Traits | Rules |
-|---|---|---|---|---|---|---|---|---|
+|-----------------|-----|--------------|------------|------|------|------|-----------|-----------------------|
 | CORE-0-001 | 3 | Eager Runner | Persistent | 1 | 1 | 2/1 | Runner |  |
 | CORE-0-002 | 3 | Line Breaker | Persistent | 2 | 1 | 3/2 | Soldier |  |
 | CORE-0-003 | 3 | Torchbearer | Persistent | 2 | 1 | 2/2 | Soldier | Echo: Deal 1 damage to a Persistent. |
@@ -32,7 +51,7 @@ Two ready-to-play 40-card decks and eight Strongholds, with no setting. With the
 **Stronghold:** The Long Wall (Fortify). A slow deck. Block with Guards, keep some Flow for reactions during the opponent's turn, and win with large Persistents. Night Watch can enter play in the middle of a Conflict and defend at once.
 
 | Code | Qty | Name | Type | Cost | Flow | S/R | Traits | Rules |
-|---|---|---|---|---|---|---|---|---|
+|-----------------|-----|--------------|------------|------|------|------|-----------|-----------------------|
 | CORE-0-015 | 3 | Gate Warden | Persistent | 1 | 1 | 1/3 | Keeper | Guard. |
 | CORE-0-016 | 3 | Watchman | Persistent | 2 | 1 | 2/3 | Keeper |  |
 | CORE-0-017 | 3 | Signal Tower | Persistent | 2 | 1 | 0/4 | Structure | Reaction, Commit this card: The attackers' total Strength gets -2 in this Conflict. |
