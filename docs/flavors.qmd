@@ -1,0 +1,41 @@
+---
+title: "Flavors"
+subtitle: "One Game, Many Worlds"
+format-links: false
+---
+
+[Set 0](set-0.md) is the universal set. It has no setting, so it can take any. A flavor gives the same cards new names, art, and mood. Costs, numbers, and effects never change, so if you know one flavor, you can play them all.
+
+## Available now
+
+::: {.versions}
+::: {.version .version-horde}
+![](assets/cards/hh-1-013.png){fig-alt="Dragonfire, a Horde and Hold card"}
+
+### Horde and Hold
+
+Fantasy: goblins and orcs against dwarves.
+
+[See the cards](horde-and-hold.md){.go}
+[Print it](print-and-play.qmd){.go .quiet}
+:::
+
+::: {.version .version-core}
+![](assets/cards/core-0-013.png){fig-alt="Breach, the same card in the universal set"}
+
+### Universal set
+
+The same cards, with no setting.
+
+[See the cards](set-0.md){.go}
+[Print it](print-and-play.qmd){.go .quiet}
+:::
+:::
+
+Compare the two cards above. Dragonfire and Breach have the same cost, the same Flow Value, and the same effect.
+
+## Make your own
+
+A flavor is one text file. [The file of Horde and Hold](https://github.com/zeruhur/flowhold/blob/main/data/horde-and-hold.json) shows how it works: for each card it has a name, an icon, and a line of flavor text. The [repository](https://github.com/zeruhur/flowhold#flavors) explains how to turn it into cards to print.
+
+Flowhold uses the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license. You can publish and sell your flavor if you credit the original and share yours under the same license.

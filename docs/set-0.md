@@ -1,6 +1,6 @@
 ---
 title: "Flowhold Set 0"
-subtitle: "The Starter Set"
+subtitle: "The Universal Set"
 author: "Roberto Bisceglie"
 version: "0.1, for Core Engine v0.2"
 lang: en
@@ -23,7 +23,9 @@ format:
     toc: true
 ---
 
-Two ready-to-play 40-card decks and eight Strongholds, with no setting. With the Escalation Track and a turn summary card, the set is exactly 90 cards: ten sheets of nine.
+Set 0 is the universal set: everything two players need, with no setting. Flavors such as [Horde and Hold](horde-and-hold.md) give the same cards new names, art, and mood.
+
+The set has a fast 40-card deck, a slow 40-card deck, and eight Strongholds. With the Escalation Track and a turn summary card, the set is exactly 90 cards: ten sheets of nine.
 
 ## Vanguard
 

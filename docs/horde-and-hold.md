@@ -1,6 +1,6 @@
 ---
 title: "Horde and Hold"
-subtitle: "The Fantasy Version of Flowhold Set 0"
+subtitle: "A Fantasy Flavor for Flowhold"
 author: "Roberto Bisceglie"
 version: "0.1, for Core Engine v0.2"
 lang: en
@@ -9,7 +9,7 @@ cover-logo: assets/logo.svg
 format:
   html:
     title-block-banner: "#5E1B2B"
-    body-classes: fantasy
+    body-classes: horde-and-hold
   typst:
     toc: true
     toc-depth: 2
@@ -25,13 +25,13 @@ format:
     toc: true
 ---
 
-The mountain has one gate, two armies, and not enough room for both. Horde and Hold is [Set 0](set-0.md) with a fantasy flavor: ten sheets of nine cards, ready to print.
+The mountain has one gate, two armies, and not enough room for both. Horde and Hold is a fantasy flavor for [Set 0](set-0.md), the universal set: new names, art, and mood for the same cards.
 
-Every number and effect is identical to Set 0, so the test results of Set 0 also apply here. Use one version or the other, and do not mix their cards in the same deck: the same card would have two names, and that breaks the limit of 3 copies.
+Every number and effect is identical to the universal set, so its test results also apply here. Do not mix cards from different flavors in the same deck: the same card would have two names, and that breaks the limit of 3 copies.
 
 ## Horde
 
-**Stronghold:** The Goblin Camp (Press). The fast deck. Goblins and orcs attack early and spend their Flow every turn. When their Integrity is low, the Surge effects switch on.
+**Stronghold:** The Goblin Camp (Press). The fast side. Goblins and orcs attack early and spend their Flow every turn. When their Integrity is low, the Surge effects switch on.
 
 | Code | Qty | Name | Type | Cost | Flow | S/R | Traits | Rules |
 |-----------------|-----|--------------|------------|------|------|------|-----------|-----------------------|
@@ -52,7 +52,7 @@ Every number and effect is identical to Set 0, so the test results of Set 0 also
 
 ## Hold
 
-**Stronghold:** The Mountain Gate (Fortify). The slow deck. Dwarves block with Guards, keep some Flow for reactions, and win with large Persistents. Tunnel Fighter can enter play in the middle of a Conflict and defend at once.
+**Stronghold:** The Mountain Gate (Fortify). The slow side. Dwarves block with Guards, keep some Flow for reactions, and win with large Persistents. Tunnel Fighter can enter play in the middle of a Conflict and defend at once.
 
 | Code | Qty | Name | Type | Cost | Flow | S/R | Traits | Rules |
 |-----------------|-----|--------------|------------|------|------|------|-----------|-----------------------|
@@ -88,7 +88,7 @@ Each has 20 Integrity and one ability from Core Engine Section 10.1.
 
 ## Icon credits
 
-The icons come from [game-icons.net](https://game-icons.net) and are used under the [Creative Commons Attribution 3.0 license](https://creativecommons.org/licenses/by/3.0/). They were changed to grey fill with a black outline. The quick rules cover uses the Dragonfire icon.
+The icons come from [game-icons.net](https://game-icons.net) and are used under the [Creative Commons Attribution 3.0 license](https://creativecommons.org/licenses/by/3.0/). They were changed to grey fill with a black outline. The quick rules cover uses [spiked-dragon-head](https://game-icons.net/1x1/delapouite/spiked-dragon-head.html) by Delapouite.
 
 | Card | Icon | Author |
 |---|---|---|

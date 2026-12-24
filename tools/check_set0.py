@@ -1,7 +1,8 @@
 """Check data/set-0.json against the Core Engine limits and docs/set-0.md.
-Also check that the Horde and Hold document is up to date."""
+Also check that the document of each flavor is up to date."""
 import json, os
-from make_theme_doc import render
+from make_flavor_docs import path, render
+from sets import flavors
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 data = json.load(open("data/set-0.json", encoding="utf-8"))
 doc = open("docs/set-0.md", encoding="utf-8").read()
@@ -21,7 +22,8 @@ for c in data["cards"]:
 for name, n in decks.items():
     if not 40 <= n <= 60:
         errors.append(f"{name}: {n} cards")
-if open("docs/horde-and-hold.md", encoding="utf-8").read() != render():
-    errors.append("docs/horde-and-hold.md is out of date: run tools/make_theme_doc.py")
+for name in flavors():
+    if open(path(name), encoding="utf-8").read() != render(name):
+        errors.append(f"docs/{name}.md is out of date: run tools/make_flavor_docs.py")
 print("\n".join(errors) or f"OK: {len(data['cards'])} cards, decks {decks}")
 raise SystemExit(bool(errors))

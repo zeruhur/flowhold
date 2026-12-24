@@ -5,13 +5,13 @@ format-links: false
 
 You need a printer, scissors or a cutter, and some small counters.
 
-There are two versions of the same game. The rules, numbers, and effects are identical, so choose the one you like.
+Print the universal set, or a [flavor](flavors.qmd) of it. The rules, numbers, and effects are identical, so choose the one you like. You only need one.
 
 ::: {.versions}
 ::: {.version .version-core}
 ![](assets/cards/core-0-004.png){fig-alt="Pathfinder, a Set 0 card"}
 
-### Set 0
+### Universal set
 
 No setting, geometric art.
 
@@ -19,19 +19,19 @@ No setting, geometric art.
 [Quick rules, 1 sheet](../dist/Flowhold_Quick_Rules_Pocketmod.pdf){.go .quiet}
 :::
 
-::: {.version .version-fantasy}
+::: {.version .version-horde}
 ![](assets/cards/hh-1-004.png){fig-alt="Goblin Stalker, a Horde and Hold card"}
 
 ### Horde and Hold
 
-Goblins and orcs against dwarves.
+Fantasy: goblins and orcs against dwarves.
 
 [Cards, 10 sheets](../dist/Flowhold_Horde_and_Hold_Print_and_Play.pdf){.go}
 [Quick rules, 1 sheet](../dist/Flowhold_Horde_and_Hold_Quick_Rules_Pocketmod.pdf){.go .quiet}
 :::
 :::
 
-Each card file has two 40-card decks, eight Strongholds, the Escalation Track, and a turn summary. All files are A4 PDFs, in black and white, and use little ink.
+Each card file has a fast deck and a slow deck of 40 cards, eight Strongholds, the Escalation Track, and a turn summary. All files are A4 PDFs, in black and white, and use little ink.
 
 ## Cards
 
@@ -53,7 +53,7 @@ Use coins, beads, or anything small to track Flow, damage, and Integrity. Each S
 
 ## Start a game
 
-With Set 0, one player takes **Vanguard** with The Open Road and the other takes **Bastion** with The Long Wall. With Horde and Hold, use the **Horde** with The Goblin Camp and the **Hold** with The Mountain Gate. The quick rules cover the setup. The [Core Engine](core-engine.md) has the complete rules.
+With the universal set, one player takes **Vanguard** with The Open Road and the other takes **Bastion** with The Long Wall. With Horde and Hold, use the **Horde** with The Goblin Camp and the **Hold** with The Mountain Gate. The quick rules cover the setup. The [Core Engine](core-engine.md) has the complete rules.
 
 ## Tell us how it went
 

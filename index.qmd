@@ -14,17 +14,17 @@ format-links: false
 <section class="hero">
   <h1><span class="flow">Flow</span><span class="hold">hold</span></h1>
   <p class="pitch"><span class="flow">Spend it now,</span> <span class="hold">or hold it back.</span></p>
-  <a class="go" href="docs/print-and-play.html">Print the decks</a>
+  <a class="go" href="docs/print-and-play.html">Print and play</a>
   <div class="fans">
     <div class="fan fan-flow">
-      <img src="docs/assets/cards/core-0-006.png" alt="Battering Ram, from the Vanguard deck" width="238" height="333">
-      <img src="docs/assets/cards/core-0-004.png" alt="Pathfinder, from the Vanguard deck" width="238" height="333">
-      <img src="docs/assets/cards/core-0-007.png" alt="Banner Champion, from the Vanguard deck" width="238" height="333">
+      <img src="docs/assets/cards/core-0-006.png" alt="Battering Ram" width="238" height="333">
+      <img src="docs/assets/cards/core-0-004.png" alt="Pathfinder" width="238" height="333">
+      <img src="docs/assets/cards/core-0-007.png" alt="Banner Champion" width="238" height="333">
     </div>
     <div class="fan fan-hold">
-      <img src="docs/assets/cards/core-0-021.png" alt="Night Watch, from the Bastion deck" width="238" height="333">
-      <img src="docs/assets/cards/core-0-022.png" alt="Old Guardian, from the Bastion deck" width="238" height="333">
-      <img src="docs/assets/cards/core-0-020.png" alt="Stone Tower, from the Bastion deck" width="238" height="333">
+      <img src="docs/assets/cards/core-0-021.png" alt="Night Watch" width="238" height="333">
+      <img src="docs/assets/cards/core-0-022.png" alt="Old Guardian" width="238" height="333">
+      <img src="docs/assets/cards/core-0-020.png" alt="Stone Tower" width="238" height="333">
     </div>
   </div>
 </section>
@@ -32,7 +32,7 @@ format-links: false
 <section class="band">
   <div class="cols">
     <div>
-      <h2>Two players, two decks, one hard choice</h2>
+      <h2>Two players, one hard choice</h2>
       <p>You each defend a Stronghold with 20 Integrity. You pay for cards with Flow, and you can discard any card in your hand to get a little more.</p>
       <p>Your Flow lasts through your opponent's turn. Use it all to attack, or keep some back to react when they do.</p>
       <p>Flowhold is open source and made to print at home: ten sheets of paper, black and white.</p>
@@ -46,18 +46,18 @@ format-links: false
   </div>
 </section>
 
-<section class="band fantasy-band">
+<section class="band horde-band">
   <div class="cols">
     <div>
       <h2>Horde and Hold</h2>
-      <p>The mountain has one gate, two armies, and not enough room for both.</p>
-      <p>This is the same game with goblins, orcs, and dwarves. Every number and effect is identical, so print the version you like.</p>
-      <a class="go" href="docs/horde-and-hold.html">See the fantasy cards</a>
+      <p>The universal set has no setting. A flavor gives it one: new names, art, and mood, with the same numbers and effects.</p>
+      <p>Horde and Hold is the first flavor, with goblins, orcs, and dwarves. More will follow.</p>
+      <a class="go" href="docs/horde-and-hold.html">See this flavor</a>
     </div>
     <div class="fan">
-      <img src="docs/assets/cards/hh-1-001.png" alt="Goblin Runner, from the Horde deck" width="238" height="333" loading="lazy">
-      <img src="docs/assets/cards/hh-1-013.png" alt="Dragonfire, from the Horde deck" width="238" height="333" loading="lazy">
-      <img src="docs/assets/cards/hh-1-015.png" alt="Gatekeeper, from the Hold deck" width="238" height="333" loading="lazy">
+      <img src="docs/assets/cards/hh-1-001.png" alt="Goblin Runner" width="238" height="333" loading="lazy">
+      <img src="docs/assets/cards/hh-1-013.png" alt="Dragonfire" width="238" height="333" loading="lazy">
+      <img src="docs/assets/cards/hh-1-015.png" alt="Gatekeeper" width="238" height="333" loading="lazy">
     </div>
   </div>
 </section>
@@ -66,7 +66,7 @@ format-links: false
   <div class="cols even">
     <div>
       <h2>Learn it, then change it</h2>
-      <p>The <a href="docs/core-engine.html">Core Engine</a> has the complete rules, with no setting. <a href="docs/set-0.html">Set 0</a> shows every card in the two starter decks. You can design your own modules: cards from different ones can be played together.</p>
+      <p>The <a href="docs/core-engine.html">Core Engine</a> has the complete rules, with no setting. The <a href="docs/set-0.html">universal set</a> shows every card you need to start. You can give it <a href="docs/flavors.html">your own flavor</a>, or design new modules with new cards.</p>
     </div>
     <div>
       <h2>Tell us if it is fun</h2>

@@ -47,7 +47,7 @@ main a:not(.go) { color: var(--link); }
   h1.title { font-size: clamp(2.6rem, 6vw, 4.4rem); font-weight: 700; line-height: .95; }
   .subtitle { font-size: 1.3rem; opacity: 1; }
 }
-.fantasy, .home .fantasy-band, .version-fantasy {
+.horde-and-hold, .home .horde-band, .version-horde {
   h1.title, h2, h3 { font-family: "Almendra", serif; }
 }
 main h2 { border-bottom: 0; font-size: 2rem; }
@@ -114,7 +114,7 @@ main.home > #title-block-header { display: none; } // empty here, but its margin
   align-items: center;
   &.even { align-items: start; }
 }
-.fantasy-band {
+.horde-band {
   background: $oxblood;
   color: #fff;
   .cols h2 { color: #fff; font-size: clamp(2.6rem, 6vw, 4.4rem); }
@@ -142,7 +142,7 @@ main.home > #title-block-header { display: none; } // empty here, but its margin
 .card-table summary { cursor: pointer; font-weight: 700; color: var(--link); padding: .4rem 0; }
 main table { display: block; overflow-x: auto; }
 
-// Print and play: the two versions
+// Print and play, Flavors: one panel for each version
 .versions { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr)); gap: 1.2rem; margin: 1.5rem 0; }
 .version {
   background: $teal;
@@ -154,7 +154,7 @@ main table { display: block; overflow-x: auto; }
   .go { margin: .25rem; }
   p { margin-bottom: .8rem; }
 }
-.version-fantasy { background: $oxblood; }
+.version-horde { background: $oxblood; }
 
 // "Other Formats" links get moved into #quarto-margin-sidebar by
 // assets/format-links-top.html. On mobile, #quarto-margin-sidebar is a grid
@@ -214,6 +214,6 @@ main table { display: block; overflow-x: auto; }
   .hero .fan img { width: 6.2rem; flex: none; margin: 0 -1.45rem; }
   .hero .pitch { font-size: 1.05rem; }
   .hero .fan { margin-bottom: -1.5rem; }
-  .fantasy-band .fan img { width: 34%; }
+  .horde-band .fan img { width: 34%; }
   .track ol { height: 11rem; }
 }

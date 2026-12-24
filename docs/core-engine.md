@@ -38,7 +38,7 @@ Flowhold is a modular, expandable card game engine for two players, designed for
 ### Governing principles
 
 - The Core Engine does not dictate genre, tone, or setting.
-- Every mechanic in the Core Engine appears at least once in Set 0, the starter set.
+- Every mechanic in the Core Engine appears at least once in Set 0, the universal set.
 - Module content is additive. A Module overrides a Core rule only through a formal Core amendment or where this document explicitly allows it.
 - Any two sets that comply with the Core Engine and their Module Specs can be combined in play.
 - All official templates are released in open formats. Every card set includes an ink-light version (black and white, minimal fill areas) for home printing.
