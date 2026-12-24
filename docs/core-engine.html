@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-a22eca0334ad73cb69a5a04dbd2e291c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-42dbbfc47ab3202e0a210ed9e7fa3004.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-a22eca0334ad73cb69a5a04dbd2e291c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-cf92a4608ad4e70c315a66d4a3a50313.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-0c386e19443894c98a23d814b2a22f6d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-cf92a4608ad4e70c315a66d4a3a50313.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -80,9 +80,26 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<style>
+
+      .quarto-title-block .quarto-title-banner h1,
+      .quarto-title-block .quarto-title-banner h2,
+      .quarto-title-block .quarto-title-banner h3,
+      .quarto-title-block .quarto-title-banner h4,
+      .quarto-title-block .quarto-title-banner h5,
+      .quarto-title-block .quarto-title-banner h6
+      {
+        color: #0E2A30;
+      }
+
+      .quarto-title-block .quarto-title-banner {
+        color: #0E2A30;
+background: #F5B32B;
+      }
+</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,700;1,400;1,700&amp;family=Barlow+Condensed:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,700;1,400;1,700&amp;family=Barlow+Condensed:wght@600;700&amp;family=Almendra:wght@700&amp;display=swap" rel="stylesheet">
 
 
 </head>
@@ -260,10 +277,14 @@ ul.task-list li input[type="checkbox"] {
   </script>
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../docs/assets/logo.svg" alt="" class="navbar-logo light-content">
+    <img src="../docs/assets/logo.svg" alt="" class="navbar-logo dark-content">
+    </a>
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">Flowhold</span>
     </a>
@@ -287,11 +308,11 @@ ul.task-list li input[type="checkbox"] {
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../docs/set-0.html"> 
-<span class="menu-text">Set 0</span></a>
+<span class="menu-text">Universal set</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../docs/horde-and-hold.html"> 
-<span class="menu-text">Horde and Hold</span></a>
+    <a class="nav-link" href="../docs/flavors.html"> 
+<span class="menu-text">Flavors</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
@@ -310,7 +331,30 @@ ul.task-list li input[type="checkbox"] {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-body">
+      <h1 class="title">Flowhold Core Engine</h1>
+            <p class="subtitle lead">An Open Expandable Card Game Engine</p>
+                      </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta">
+
+      <div>
+      <div class="quarto-title-meta-heading">Author</div>
+      <div class="quarto-title-meta-contents">
+               <p>Roberto Bisceglie </p>
+            </div>
+    </div>
+      
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
@@ -369,33 +413,11 @@ ul.task-list li input[type="checkbox"] {
 <div class="toc-actions"><ul><li><a href="https://github.com/zeruhur/flowhold/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div><div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="core-engine.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li><li><a href="core-engine.docx"><i class="bi bi-file-word"></i>MS Word</a></li><li><a href="core-engine.odt"><i class="bi bi-file"></i>OpenOffice</a></li><li><a href="core-engine.epub"><i class="bi bi-file"></i>ePub</a></li></ul></div></nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
-
-
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Flowhold Core Engine</h1>
-<p class="subtitle lead">An Open Expandable Card Game Engine</p>
-</div>
+<main class="content quarto-banner-title-block" id="quarto-document-content" tabindex="-1">
 
 
 
-<div class="quarto-title-meta">
 
-    <div>
-    <div class="quarto-title-meta-heading">Author</div>
-    <div class="quarto-title-meta-contents">
-             <p>Roberto Bisceglie </p>
-          </div>
-  </div>
-    
-  
-    
-  </div>
-  
-
-
-</header>
 
 
 <p><em>Released under Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). You are free to share and adapt this material for any purpose, provided you credit the original authors and release derivatives under the same license.</em></p>
@@ -411,7 +433,7 @@ ul.task-list li input[type="checkbox"] {
 <h3 class="anchored" data-anchor-id="governing-principles">Governing principles</h3>
 <ul>
 <li>The Core Engine does not dictate genre, tone, or setting.</li>
-<li>Every mechanic in the Core Engine appears at least once in Set 0, the starter set.</li>
+<li>Every mechanic in the Core Engine appears at least once in Set 0, the universal set.</li>
 <li>Module content is additive. A Module overrides a Core rule only through a formal Core amendment or where this document explicitly allows it.</li>
 <li>Any two sets that comply with the Core Engine and their Module Specs can be combined in play.</li>
 <li>All official templates are released in open formats. Every card set includes an ink-light version (black and white, minimal fill areas) for home printing.</li>

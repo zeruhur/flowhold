@@ -4,7 +4,7 @@
     "href": "docs/print-and-play.html",
     "title": "Print and Play",
     "section": "",
-    "text": "You need a printer, scissors or a cutter, and some small counters.\nThere are two versions of the same game. The rules, numbers, and effects are identical, so choose the one you like.\nEach card file has two 40-card decks, eight Strongholds, the Escalation Track, and a turn summary. All files are black and white and use little ink."
+    "text": "You need a printer, scissors or a cutter, and some small counters.\nPrint the universal set, or a flavor of it. The rules, numbers, and effects are identical, so choose the one you like. You only need one.\nEach card file has a fast deck and a slow deck of 40 cards, eight Strongholds, the Escalation Track, and a turn summary. All files are A4 PDFs, in black and white, and use little ink."
   },
   {
     "objectID": "docs/print-and-play.html#cards",
@@ -32,7 +32,7 @@
     "href": "docs/print-and-play.html#start-a-game",
     "title": "Print and Play",
     "section": "Start a game",
-    "text": "Start a game\nWith Set 0, one player takes Vanguard with The Open Road and the other takes Bastion with The Long Wall. With Horde and Hold, use the Horde with The Goblin Camp and the Hold with The Mountain Gate. The quick rules cover the setup. The Core Engine has the complete rules."
+    "text": "Start a game\nWith the universal set, one player takes Vanguard with The Open Road and the other takes Bastion with The Long Wall. With Horde and Hold, use the Horde with The Goblin Camp and the Hold with The Mountain Gate. The quick rules cover the setup. The Core Engine has the complete rules."
   },
   {
     "objectID": "docs/print-and-play.html#tell-us-how-it-went",
@@ -42,74 +42,39 @@
     "text": "Tell us how it went\nOpen an issue with the decks you used, who went first, who won, and how many turns the game took. The most useful question right now: did anyone choose to keep Flow for the opponent’s turn, and did it feel worthwhile?"
   },
   {
-    "objectID": "docs/horde-and-hold.html",
-    "href": "docs/horde-and-hold.html",
-    "title": "Flowhold: Horde and Hold",
+    "objectID": "docs/set-0.html",
+    "href": "docs/set-0.html",
+    "title": "Flowhold Set 0",
     "section": "",
-    "text": "The mountain has one gate, two armies, and not enough room for both. Horde and Hold is Set 0 with a fantasy flavor: ten sheets of nine cards, ready to print.\nEvery number and effect is identical to Set 0, so the test results of Set 0 also apply here. Use one version or the other, and do not mix their cards in the same deck: the same card would have two names, and that breaks the limit of 3 copies."
+    "text": "Set 0 is the universal set: everything two players need, with no setting. Flavors such as Horde and Hold give the same cards new names, art, and mood.\nThe set has a fast 40-card deck, a slow 40-card deck, and eight Strongholds. With the Escalation Track and a turn summary card, the set is exactly 90 cards: ten sheets of nine."
   },
   {
-    "objectID": "docs/horde-and-hold.html#horde",
-    "href": "docs/horde-and-hold.html#horde",
-    "title": "Flowhold: Horde and Hold",
-    "section": "Horde",
-    "text": "Horde\nStronghold: The Goblin Camp (Press). The fast deck. Goblins and orcs attack early and spend their Flow every turn. When their Integrity is low, the Surge effects switch on.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nQty\nName\nType\nCost\nFlow\nS/R\nTraits\nRules\n\n\n\n\nHH-1-001\n3\nGoblin Runner\nPersistent\n1\n1\n2/1\nGoblin\n\n\n\nHH-1-002\n3\nOrc Raider\nPersistent\n2\n1\n3/2\nOrc\n\n\n\nHH-1-003\n3\nEmber Shaman\nPersistent\n2\n1\n2/2\nOrc\nEcho: Deal 1 damage to a Persistent.\n\n\nHH-1-004\n3\nGoblin Stalker\nPersistent\n3\n1\n3/3\nGoblin\nAnchor.\n\n\nHH-1-005\n3\nBlood Captain\nPersistent\n3\n1\n3/3\nOrc\nSurge [10]: Draw one card.\n\n\nHH-1-006\n3\nBone Catapult\nPersistent\n4\n2\n5/3\nConstruct\n\n\n\nHH-1-007\n3\nOrc Warlord\nPersistent\n5\n1\n5/5\nOrc\nBrace [1].\n\n\nHH-1-008\n2\nLast Berserker\nPersistent\n6\n1\n7/5\nOrc\nVolatile.\n\n\nHH-1-009\n3\nBurning Arrow\nEvent\n1\n2\n\nTactic\nSwift. Deal 2 damage to a Persistent.\n\n\nHH-1-010\n3\nWar Horn\nEvent\n1\n2\n\nTactic\nSwift. Play only during a Conflict. Your side’s total Strength gets +3 in this Conflict.\n\n\nHH-1-011\n3\nRaven Scouts\nEvent\n2\n1\n\nOmen\nDraw two cards.\n\n\nHH-1-012\n3\nJagged Blade\nModifier\n1\n1\n\nGear\nLinked [Orc]. Attached Persistent gets +2 Strength.\n\n\nHH-1-013\n2\nDragonfire\nEvent\n2\n2\n\nMagic\nDeal 2 damage to the opponent’s Stronghold. Surge [10]: Deal 2 more.\n\n\nHH-1-014\n3\nBlood Frenzy\nEvent\n1\n1\n\nMagic\nReady one Committed Persistent you control."
+    "objectID": "docs/set-0.html#vanguard",
+    "href": "docs/set-0.html#vanguard",
+    "title": "Flowhold Set 0",
+    "section": "Vanguard",
+    "text": "Vanguard\nStronghold: The Open Road (Press). A fast deck. Play cheap Persistents, attack early, and spend your Flow every turn. Falling behind on Integrity switches on your Surge effects.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nShow as a table\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nQty\nName\nType\nCost\nFlow\nS/R\nTraits\nRules\n\n\n\n\nCORE-0-001\n3\nEager Runner\nPersistent\n1\n1\n2/1\nRunner\n\n\n\nCORE-0-002\n3\nLine Breaker\nPersistent\n2\n1\n3/2\nSoldier\n\n\n\nCORE-0-003\n3\nTorchbearer\nPersistent\n2\n1\n2/2\nSoldier\nEcho: Deal 1 damage to a Persistent.\n\n\nCORE-0-004\n3\nPathfinder\nPersistent\n3\n1\n3/3\nRunner\nAnchor.\n\n\nCORE-0-005\n3\nSiege Captain\nPersistent\n3\n1\n3/3\nSoldier\nSurge [10]: Draw one card.\n\n\nCORE-0-006\n3\nBattering Ram\nPersistent\n4\n2\n5/3\nStructure\n\n\n\nCORE-0-007\n3\nBanner Champion\nPersistent\n5\n1\n5/5\nSoldier\nBrace [1].\n\n\nCORE-0-008\n2\nLast Charge\nPersistent\n6\n1\n7/5\nSoldier\nVolatile.\n\n\nCORE-0-009\n3\nQuick Strike\nEvent\n1\n2\n\nTactic\nSwift. Deal 2 damage to a Persistent.\n\n\nCORE-0-010\n3\nBattle Cry\nEvent\n1\n2\n\nTactic\nSwift. Play only during a Conflict. Your side’s total Strength gets +3 in this Conflict.\n\n\nCORE-0-011\n3\nField Report\nEvent\n2\n1\n\nOrder\nDraw two cards.\n\n\nCORE-0-012\n3\nSharpened Edge\nModifier\n1\n1\n\nGear\nLinked [Soldier]. Attached Persistent gets +2 Strength.\n\n\nCORE-0-013\n2\nBreach\nEvent\n2\n2\n\nTactic\nDeal 2 damage to the opponent’s Stronghold. Surge [10]: Deal 2 more.\n\n\nCORE-0-014\n3\nSecond Wind\nEvent\n1\n1\n\nOrder\nReady one Committed Persistent you control."
   },
   {
-    "objectID": "docs/horde-and-hold.html#hold",
-    "href": "docs/horde-and-hold.html#hold",
-    "title": "Flowhold: Horde and Hold",
-    "section": "Hold",
-    "text": "Hold\nStronghold: The Mountain Gate (Fortify). The slow deck. Dwarves block with Guards, keep some Flow for reactions, and win with large Persistents. Tunnel Fighter can enter play in the middle of a Conflict and defend at once.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nQty\nName\nType\nCost\nFlow\nS/R\nTraits\nRules\n\n\n\n\nHH-1-015\n3\nGatekeeper\nPersistent\n1\n1\n1/3\nDwarf\nGuard.\n\n\nHH-1-016\n3\nAxe Veteran\nPersistent\n2\n1\n2/3\nDwarf\n\n\n\nHH-1-017\n3\nRune Obelisk\nPersistent\n2\n1\n0/4\nConstruct\nReaction, Commit this card: The attackers’ total Strength gets -2 in this Conflict.\n\n\nHH-1-018\n3\nForge Healer\nPersistent\n3\n2\n2/4\nDwarf\n1 Flow, Commit this card: Remove up to 2 damage from a Persistent you control.\n\n\nHH-1-019\n3\nOath Shield\nPersistent\n3\n2\n2/4\nDwarf\nGuard. Brace [1].\n\n\nHH-1-020\n3\nWatchtower\nPersistent\n4\n2\n3/6\nConstruct\nGuard.\n\n\nHH-1-021\n3\nTunnel Fighter\nPersistent\n4\n1\n3/4\nDwarf\nSwift.\n\n\nHH-1-022\n3\nElder Thane\nPersistent\n5\n1\n4/6\nDwarf\nAnchor. Brace [1].\n\n\nHH-1-023\n2\nStone Golem\nPersistent\n6\n1\n6/8\nConstruct\n\n\n\nHH-1-024\n3\nRockfall\nEvent\n2\n2\n\nTactic\nSwift. Deal 3 damage to a Persistent.\n\n\nHH-1-025\n3\nShield Wall\nEvent\n1\n2\n\nTactic\nSwift. Play only during a Conflict. Your side’s total Strength gets +3 in this Conflict.\n\n\nHH-1-026\n3\nAncestral Tome\nEvent\n2\n0\n\nLore\nDraw one card. Echo: Draw one card.\n\n\nHH-1-027\n3\nRune Armor\nModifier\n1\n1\n\nGear\nLinked [Dwarf]. Attached Persistent gets +3 Resilience.\n\n\nHH-1-028\n2\nCave-In\nEvent\n4\n2\n\nTactic\nVolatile. Deal 5 damage to a Persistent."
+    "objectID": "docs/set-0.html#bastion",
+    "href": "docs/set-0.html#bastion",
+    "title": "Flowhold Set 0",
+    "section": "Bastion",
+    "text": "Bastion\nStronghold: The Long Wall (Fortify). A slow deck. Block with Guards, keep some Flow for reactions during the opponent’s turn, and win with large Persistents. Night Watch can enter play in the middle of a Conflict and defend at once.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nShow as a table\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nQty\nName\nType\nCost\nFlow\nS/R\nTraits\nRules\n\n\n\n\nCORE-0-015\n3\nGate Warden\nPersistent\n1\n1\n1/3\nKeeper\nGuard.\n\n\nCORE-0-016\n3\nWatchman\nPersistent\n2\n1\n2/3\nKeeper\n\n\n\nCORE-0-017\n3\nSignal Tower\nPersistent\n2\n1\n0/4\nStructure\nReaction, Commit this card: The attackers’ total Strength gets -2 in this Conflict.\n\n\nCORE-0-018\n3\nMason\nPersistent\n3\n2\n2/4\nKeeper\n1 Flow, Commit this card: Remove up to 2 damage from a Persistent you control.\n\n\nCORE-0-019\n3\nShield Bearer\nPersistent\n3\n2\n2/4\nKeeper\nGuard. Brace [1].\n\n\nCORE-0-020\n3\nStone Tower\nPersistent\n4\n2\n3/6\nStructure\nGuard.\n\n\nCORE-0-021\n3\nNight Watch\nPersistent\n4\n1\n3/4\nKeeper\nSwift.\n\n\nCORE-0-022\n3\nOld Guardian\nPersistent\n5\n1\n4/6\nKeeper\nAnchor. Brace [1].\n\n\nCORE-0-023\n2\nColossus\nPersistent\n6\n1\n6/8\nStructure\n\n\n\nCORE-0-024\n3\nFalling Stones\nEvent\n2\n2\n\nTactic\nSwift. Deal 3 damage to a Persistent.\n\n\nCORE-0-025\n3\nHold the Line\nEvent\n1\n2\n\nTactic\nSwift. Play only during a Conflict. Your side’s total Strength gets +3 in this Conflict.\n\n\nCORE-0-026\n3\nOld Records\nEvent\n2\n0\n\nOrder\nDraw one card. Echo: Draw one card.\n\n\nCORE-0-027\n3\nReinforced Plate\nModifier\n1\n1\n\nGear\nLinked [Keeper]. Attached Persistent gets +3 Resilience.\n\n\nCORE-0-028\n2\nCollapse\nEvent\n4\n2\n\nTactic\nVolatile. Deal 5 damage to a Persistent."
   },
   {
-    "objectID": "docs/horde-and-hold.html#strongholds",
-    "href": "docs/horde-and-hold.html#strongholds",
-    "title": "Flowhold: Horde and Hold",
+    "objectID": "docs/set-0.html#strongholds",
+    "href": "docs/set-0.html#strongholds",
+    "title": "Flowhold Set 0",
     "section": "Strongholds",
-    "text": "Strongholds\nEach has 20 Integrity and one ability from Core Engine Section 10.1.\n\n\n\nCode\nName\nAbility\n\n\n\n\nHH-1-101\nThe Goblin Camp\nPress\n\n\nHH-1-102\nThe Mountain Gate\nFortify\n\n\nHH-1-103\nThe Wizard’s Study\nInsight\n\n\nHH-1-104\nThe Silver Well\nFlow Surge\n\n\nHH-1-105\nThe Fighting Pit\nRally\n\n\nHH-1-106\nThe Old Graveyard\nRecall\n\n\nHH-1-107\nThe Thieves’ Den\nDisrupt\n\n\nHH-1-108\nThe Sacred Grove\nMend"
+    "text": "Strongholds\nEach has 20 Integrity and one ability from Core Engine Section 10.1.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nShow as a table\n\n\n\nCode\nName\nAbility\n\n\n\n\nCORE-0-101\nThe Open Road\nPress\n\n\nCORE-0-102\nThe Long Wall\nFortify\n\n\nCORE-0-103\nThe Quiet Library\nInsight\n\n\nCORE-0-104\nThe Deep Spring\nFlow Surge\n\n\nCORE-0-105\nThe Drill Yard\nRally\n\n\nCORE-0-106\nThe Lost Archive\nRecall\n\n\nCORE-0-107\nThe Listening Post\nDisrupt\n\n\nCORE-0-108\nThe Healing House\nMend"
   },
   {
-    "objectID": "docs/horde-and-hold.html#icon-credits",
-    "href": "docs/horde-and-hold.html#icon-credits",
-    "title": "Flowhold: Horde and Hold",
-    "section": "Icon credits",
-    "text": "Icon credits\nThe icons come from game-icons.net and are used under the Creative Commons Attribution 3.0 license. They were changed to grey fill with a black outline. The quick rules cover uses the Dragonfire icon.\n\n\n\nCard\nIcon\nAuthor\n\n\n\n\nGoblin Runner\ngoblin\nCaro Asercion\n\n\nOrc Raider\norc-head\nDelapouite\n\n\nEmber Shaman\nfire-bowl\nLorc\n\n\nGoblin Stalker\nhooded-assassin\nDarkZaitzev\n\n\nBlood Captain\ncrossed-axes\nLorc\n\n\nBone Catapult\ncatapult\nHeavenlyDog\n\n\nOrc Warlord\nhorned-helm\nLorc\n\n\nLast Berserker\nbarbarian\nDelapouite\n\n\nBurning Arrow\nflaming-arrow\nLorc\n\n\nWar Horn\nhunting-horn\nLorc\n\n\nRaven Scouts\nraven\nLorc\n\n\nJagged Blade\ncroc-sword\nLorc\n\n\nDragonfire\nspiked-dragon-head\nDelapouite\n\n\nBlood Frenzy\nenrage\nDelapouite\n\n\nGatekeeper\ndwarf-face\nDelapouite\n\n\nAxe Veteran\nbattle-axe\nLorc\n\n\nRune Obelisk\nobelisk\nDelapouite\n\n\nForge Healer\nanvil-impact\nLorc\n\n\nOath Shield\nbordered-shield\nLorc\n\n\nWatchtower\nwatchtower\nDelapouite\n\n\nTunnel Fighter\nmining\nLorc\n\n\nElder Thane\nthrone-king\nDelapouite\n\n\nStone Golem\nrock-golem\nDelapouite\n\n\nRockfall\nfalling-rocks\nDelapouite\n\n\nShield Wall\nvibrating-shield\nDelapouite\n\n\nAncestral Tome\nspell-book\nDelapouite\n\n\nRune Armor\nbreastplate\nLorc\n\n\nCave-In\nearth-crack\nLorc\n\n\nThe Goblin Camp\ngoblin-camp\nDelapouite\n\n\nThe Mountain Gate\ndungeon-gate\nDelapouite\n\n\nThe Wizard’s Study\nwizard-face\nDelapouite\n\n\nThe Silver Well\nwell\nDelapouite\n\n\nThe Fighting Pit\nsword-clash\nLorc\n\n\nThe Old Graveyard\ngraveyard\nDelapouite\n\n\nThe Thieves’ Den\ncloak-dagger\nLorc\n\n\nThe Sacred Grove\nholy-oak\nCathelineau"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Flowhold",
-    "section": "",
-    "text": "An Open Expandable Card Game Engine\nTwo players, two decks, ten sheets of paper.\nPrint and play"
-  },
-  {
-    "objectID": "index.html#how-it-plays",
-    "href": "index.html#how-it-plays",
-    "title": "Flowhold",
-    "section": "How it plays",
-    "text": "How it plays\nEach player defends a Stronghold with 20 Integrity. You pay for cards with Flow, and any card in your hand can be discarded to get a little more. Your Flow lasts through your opponent’s turn, so every turn asks the same question: spend it now, or hold some back to react?\nWhen a Stronghold is damaged, both players start to receive more Flow. The game speeds up as it gets closer to the end."
-  },
-  {
-    "objectID": "index.html#what-is-here",
-    "href": "index.html#what-is-here",
-    "title": "Flowhold",
-    "section": "What is here",
-    "text": "What is here\n\n\nCore Engine\nThe complete rules. They have no setting. Community modules can add themes, factions, card types, and keywords, and cards from different modules can be played together.\nRead the rules\n\n\nSet 0\nThe starter set: Vanguard attacks early, Bastion defends and reacts. It also includes eight Strongholds and the questions that need an answer from playtesters.\nSee the cards"
-  },
-  {
-    "objectID": "index.html#horde-and-hold",
-    "href": "index.html#horde-and-hold",
-    "title": "Flowhold",
-    "section": "Horde and Hold",
-    "text": "Horde and Hold\nDo you prefer goblins and dwarves? This is the same game with a fantasy flavor. Every number and effect is identical to Set 0.\n\n   \n\nSee the fantasy cards"
-  },
-  {
-    "objectID": "index.html#help-test-it",
-    "href": "index.html#help-test-it",
-    "title": "Flowhold",
-    "section": "Help test it",
-    "text": "Help test it\nFlowhold is a draft. Bots have played thousands of games with it, but simple bots cannot say whether it is fun. If you play a game, open an issue and say which decks you used, who went first, who won, and how many turns it took."
+    "objectID": "docs/set-0.html#test-notes",
+    "href": "docs/set-0.html#test-notes",
+    "title": "Flowhold Set 0",
+    "section": "Test notes",
+    "text": "Test notes\nResults of 4000 simulated games, Vanguard against Bastion:\n\nVanguard wins 47%, Bastion 53%.\nThe first player wins 49%.\nThe median game lasts 16 turns, counting both players. One game in ten lasts 27 turns or more.\n\nLimits of the test:\n\nThe bots are simple and look only one action ahead.\nThe bot uses Fortify after seeing the defenders, later than the rule allows. This slightly favors Bastion.\nOnly Press and Fortify were simulated. The other six Strongholds are untested.\nBastion against Bastion is slow: a median of 34 turns in a smaller test of 1000 games, run before two small cost changes to Vanguard cards.\n\nQuestions for human playtests:\n\nDo you ever choose to keep Flow for the opponent’s turn? Does it feel worthwhile?\nIs dividing damage quick and clear at the table?\nDo Quick Strike, Second Wind, and Hold the Line earn their place? The bots play them least."
   },
   {
     "objectID": "docs/core-engine.html",
@@ -123,7 +88,7 @@
     "href": "docs/core-engine.html#design-principles",
     "title": "Flowhold Core Engine",
     "section": "1. Design Principles",
-    "text": "1. Design Principles\nFlowhold is a modular, expandable card game engine for two players, designed for community development and print-and-play accessibility. It has three layers:\n\nCore Engine (this document). The universal, genre-neutral rules. It is a complete game system and governs every interaction in multi-module games.\nModule Spec (separate document). The design contract a community expansion must fulfill. Modules add themes, card types, keywords, and optional rules within the bounds set here.\nReleases. Community-created card sets designed against a declared Module Spec.\n\n\nGoverning principles\n\nThe Core Engine does not dictate genre, tone, or setting.\nEvery mechanic in the Core Engine appears at least once in Set 0, the starter set.\nModule content is additive. A Module overrides a Core rule only through a formal Core amendment or where this document explicitly allows it.\nAny two sets that comply with the Core Engine and their Module Specs can be combined in play.\nAll official templates are released in open formats. Every card set includes an ink-light version (black and white, minimal fill areas) for home printing."
+    "text": "1. Design Principles\nFlowhold is a modular, expandable card game engine for two players, designed for community development and print-and-play accessibility. It has three layers:\n\nCore Engine (this document). The universal, genre-neutral rules. It is a complete game system and governs every interaction in multi-module games.\nModule Spec (separate document). The design contract a community expansion must fulfill. Modules add themes, card types, keywords, and optional rules within the bounds set here.\nReleases. Community-created card sets designed against a declared Module Spec.\n\n\nGoverning principles\n\nThe Core Engine does not dictate genre, tone, or setting.\nEvery mechanic in the Core Engine appears at least once in Set 0, the universal set.\nModule content is additive. A Module overrides a Core rule only through a formal Core amendment or where this document explicitly allows it.\nAny two sets that comply with the Core Engine and their Module Specs can be combined in play.\nAll official templates are released in open formats. Every card set includes an ink-light version (black and white, minimal fill areas) for home printing."
   },
   {
     "objectID": "docs/core-engine.html#glossary",
@@ -238,38 +203,66 @@
     "text": "Appendix D: Changes from v0.1\n\nName: the working title Universal LCG System is now Flowhold. The type of game is an expandable card game (ECG).\nAttacks: a Persistent cannot attack on the turn it entered play.\nConflict: both sides deal damage, and each player divides it. In v0.1 only the losing side took damage, in full on every card.\nFlow: it lasts until your next Upkeep, not until the End Phase.\nSetup: defined opening Hand (5) and a single redraw. The second player draws two extra cards, not one.\nEscalation: each Stronghold’s thresholds count separately. The appendix table now agrees with the rule.\nEmpty Archive: your Stronghold loses 1 Integrity for each card you cannot draw. In v0.1 there was no penalty, and some games never ended.\nReactions: limited to Swift cards and Reaction abilities, with a defined order. The optional second window is now a Module matter.\nStrongholds: Surge of Flow is now Flow Surge, to avoid confusion with the Surge keyword. Flow Surge and Mend have costs. Insight and Rally are limited to once per turn. Power bands have a defined unit.\nClarified: surplus Flow from pitching, Guard, Brace, the Stronghold Zone, and section references."
   },
   {
-    "objectID": "docs/set-0.html",
-    "href": "docs/set-0.html",
-    "title": "Flowhold Set 0",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Flowhold",
     "section": "",
-    "text": "Two ready-to-play 40-card decks and eight Strongholds, with no setting. With the Escalation Track and a turn summary card, the set is exactly 90 cards: ten sheets of nine."
+    "text": "Flowhold\n  Spend it now, or hold it back.\n  Print and play\n  \n    \n      \n      \n      \n    \n    \n      \n      \n      \n    \n  \n\n\n\n  \n    \n      Two players, one hard choice\n      You each defend a Stronghold with 20 Integrity. You pay for cards with Flow, and you can discard any card in your hand to get a little more.\n      Your Flow lasts through your opponent's turn. Use it all to attack, or keep some back to react when they do.\n      Flowhold is open source and made to print at home: ten sheets of paper, black and white.\n    \n    \n      \n        34567\n      \n      Damage speeds the game up. The first time a Stronghold drops to 15, 10, and 5, both players get 1 more Flow each turn, from 3 up to 7.\n    \n  \n\n\n\n  \n    \n      Horde and Hold\n      The universal set has no setting. A flavor gives it one: new names, art, and mood, with the same numbers and effects.\n      Horde and Hold is the first flavor, with goblins, orcs, and dwarves. More will follow.\n      See this flavor\n    \n    \n      \n      \n      \n    \n  \n\n\n\n  \n    \n      Learn it, then change it\n      The Core Engine has the complete rules, with no setting. The universal set shows every card you need to start. You can give it your own flavor, or design new modules with new cards.\n    \n    \n      Tell us if it is fun\n      Flowhold is a draft. Bots have played thousands of games, but simple bots cannot say whether they enjoyed it. After a game, open an issue with the decks you used, who went first, who won, and how many turns it took."
   },
   {
-    "objectID": "docs/set-0.html#vanguard",
-    "href": "docs/set-0.html#vanguard",
-    "title": "Flowhold Set 0",
-    "section": "Vanguard",
-    "text": "Vanguard\nStronghold: The Open Road (Press). A fast deck. Play cheap Persistents, attack early, and spend your Flow every turn. Falling behind on Integrity switches on your Surge effects.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nQty\nName\nType\nCost\nFlow\nS/R\nTraits\nRules\n\n\n\n\nCORE-0-001\n3\nEager Runner\nPersistent\n1\n1\n2/1\nRunner\n\n\n\nCORE-0-002\n3\nLine Breaker\nPersistent\n2\n1\n3/2\nSoldier\n\n\n\nCORE-0-003\n3\nTorchbearer\nPersistent\n2\n1\n2/2\nSoldier\nEcho: Deal 1 damage to a Persistent.\n\n\nCORE-0-004\n3\nPathfinder\nPersistent\n3\n1\n3/3\nRunner\nAnchor.\n\n\nCORE-0-005\n3\nSiege Captain\nPersistent\n3\n1\n3/3\nSoldier\nSurge [10]: Draw one card.\n\n\nCORE-0-006\n3\nBattering Ram\nPersistent\n4\n2\n5/3\nStructure\n\n\n\nCORE-0-007\n3\nBanner Champion\nPersistent\n5\n1\n5/5\nSoldier\nBrace [1].\n\n\nCORE-0-008\n2\nLast Charge\nPersistent\n6\n1\n7/5\nSoldier\nVolatile.\n\n\nCORE-0-009\n3\nQuick Strike\nEvent\n1\n2\n\nTactic\nSwift. Deal 2 damage to a Persistent.\n\n\nCORE-0-010\n3\nBattle Cry\nEvent\n1\n2\n\nTactic\nSwift. Play only during a Conflict. Your side’s total Strength gets +3 in this Conflict.\n\n\nCORE-0-011\n3\nField Report\nEvent\n2\n1\n\nOrder\nDraw two cards.\n\n\nCORE-0-012\n3\nSharpened Edge\nModifier\n1\n1\n\nGear\nLinked [Soldier]. Attached Persistent gets +2 Strength.\n\n\nCORE-0-013\n2\nBreach\nEvent\n2\n2\n\nTactic\nDeal 2 damage to the opponent’s Stronghold. Surge [10]: Deal 2 more.\n\n\nCORE-0-014\n3\nSecond Wind\nEvent\n1\n1\n\nOrder\nReady one Committed Persistent you control."
+    "objectID": "docs/horde-and-hold.html",
+    "href": "docs/horde-and-hold.html",
+    "title": "Horde and Hold",
+    "section": "",
+    "text": "The mountain has one gate, two armies, and not enough room for both. Horde and Hold is a fantasy flavor for Set 0, the universal set: new names, art, and mood for the same cards.\nEvery number and effect is identical to the universal set, so its test results also apply here. Do not mix cards from different flavors in the same deck: the same card would have two names, and that breaks the limit of 3 copies."
   },
   {
-    "objectID": "docs/set-0.html#bastion",
-    "href": "docs/set-0.html#bastion",
-    "title": "Flowhold Set 0",
-    "section": "Bastion",
-    "text": "Bastion\nStronghold: The Long Wall (Fortify). A slow deck. Block with Guards, keep some Flow for reactions during the opponent’s turn, and win with large Persistents. Night Watch can enter play in the middle of a Conflict and defend at once.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nQty\nName\nType\nCost\nFlow\nS/R\nTraits\nRules\n\n\n\n\nCORE-0-015\n3\nGate Warden\nPersistent\n1\n1\n1/3\nKeeper\nGuard.\n\n\nCORE-0-016\n3\nWatchman\nPersistent\n2\n1\n2/3\nKeeper\n\n\n\nCORE-0-017\n3\nSignal Tower\nPersistent\n2\n1\n0/4\nStructure\nReaction, Commit this card: The attackers’ total Strength gets -2 in this Conflict.\n\n\nCORE-0-018\n3\nMason\nPersistent\n3\n2\n2/4\nKeeper\n1 Flow, Commit this card: Remove up to 2 damage from a Persistent you control.\n\n\nCORE-0-019\n3\nShield Bearer\nPersistent\n3\n2\n2/4\nKeeper\nGuard. Brace [1].\n\n\nCORE-0-020\n3\nStone Tower\nPersistent\n4\n2\n3/6\nStructure\nGuard.\n\n\nCORE-0-021\n3\nNight Watch\nPersistent\n4\n1\n3/4\nKeeper\nSwift.\n\n\nCORE-0-022\n3\nOld Guardian\nPersistent\n5\n1\n4/6\nKeeper\nAnchor. Brace [1].\n\n\nCORE-0-023\n2\nColossus\nPersistent\n6\n1\n6/8\nStructure\n\n\n\nCORE-0-024\n3\nFalling Stones\nEvent\n2\n2\n\nTactic\nSwift. Deal 3 damage to a Persistent.\n\n\nCORE-0-025\n3\nHold the Line\nEvent\n1\n2\n\nTactic\nSwift. Play only during a Conflict. Your side’s total Strength gets +3 in this Conflict.\n\n\nCORE-0-026\n3\nOld Records\nEvent\n2\n0\n\nOrder\nDraw one card. Echo: Draw one card.\n\n\nCORE-0-027\n3\nReinforced Plate\nModifier\n1\n1\n\nGear\nLinked [Keeper]. Attached Persistent gets +3 Resilience.\n\n\nCORE-0-028\n2\nCollapse\nEvent\n4\n2\n\nTactic\nVolatile. Deal 5 damage to a Persistent."
+    "objectID": "docs/horde-and-hold.html#horde",
+    "href": "docs/horde-and-hold.html#horde",
+    "title": "Horde and Hold",
+    "section": "Horde",
+    "text": "Horde\nStronghold: The Goblin Camp (Press). The fast side. Goblins and orcs attack early and spend their Flow every turn. When their Integrity is low, the Surge effects switch on.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nShow as a table\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nQty\nName\nType\nCost\nFlow\nS/R\nTraits\nRules\n\n\n\n\nHH-1-001\n3\nGoblin Runner\nPersistent\n1\n1\n2/1\nGoblin\n\n\n\nHH-1-002\n3\nOrc Raider\nPersistent\n2\n1\n3/2\nOrc\n\n\n\nHH-1-003\n3\nEmber Shaman\nPersistent\n2\n1\n2/2\nOrc\nEcho: Deal 1 damage to a Persistent.\n\n\nHH-1-004\n3\nGoblin Stalker\nPersistent\n3\n1\n3/3\nGoblin\nAnchor.\n\n\nHH-1-005\n3\nBlood Captain\nPersistent\n3\n1\n3/3\nOrc\nSurge [10]: Draw one card.\n\n\nHH-1-006\n3\nBone Catapult\nPersistent\n4\n2\n5/3\nConstruct\n\n\n\nHH-1-007\n3\nOrc Warlord\nPersistent\n5\n1\n5/5\nOrc\nBrace [1].\n\n\nHH-1-008\n2\nLast Berserker\nPersistent\n6\n1\n7/5\nOrc\nVolatile.\n\n\nHH-1-009\n3\nBurning Arrow\nEvent\n1\n2\n\nTactic\nSwift. Deal 2 damage to a Persistent.\n\n\nHH-1-010\n3\nWar Horn\nEvent\n1\n2\n\nTactic\nSwift. Play only during a Conflict. Your side’s total Strength gets +3 in this Conflict.\n\n\nHH-1-011\n3\nRaven Scouts\nEvent\n2\n1\n\nOmen\nDraw two cards.\n\n\nHH-1-012\n3\nJagged Blade\nModifier\n1\n1\n\nGear\nLinked [Orc]. Attached Persistent gets +2 Strength.\n\n\nHH-1-013\n2\nDragonfire\nEvent\n2\n2\n\nMagic\nDeal 2 damage to the opponent’s Stronghold. Surge [10]: Deal 2 more.\n\n\nHH-1-014\n3\nBlood Frenzy\nEvent\n1\n1\n\nMagic\nReady one Committed Persistent you control."
   },
   {
-    "objectID": "docs/set-0.html#strongholds",
-    "href": "docs/set-0.html#strongholds",
-    "title": "Flowhold Set 0",
+    "objectID": "docs/horde-and-hold.html#hold",
+    "href": "docs/horde-and-hold.html#hold",
+    "title": "Horde and Hold",
+    "section": "Hold",
+    "text": "Hold\nStronghold: The Mountain Gate (Fortify). The slow side. Dwarves block with Guards, keep some Flow for reactions, and win with large Persistents. Tunnel Fighter can enter play in the middle of a Conflict and defend at once.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nShow as a table\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nQty\nName\nType\nCost\nFlow\nS/R\nTraits\nRules\n\n\n\n\nHH-1-015\n3\nGatekeeper\nPersistent\n1\n1\n1/3\nDwarf\nGuard.\n\n\nHH-1-016\n3\nAxe Veteran\nPersistent\n2\n1\n2/3\nDwarf\n\n\n\nHH-1-017\n3\nRune Obelisk\nPersistent\n2\n1\n0/4\nConstruct\nReaction, Commit this card: The attackers’ total Strength gets -2 in this Conflict.\n\n\nHH-1-018\n3\nForge Healer\nPersistent\n3\n2\n2/4\nDwarf\n1 Flow, Commit this card: Remove up to 2 damage from a Persistent you control.\n\n\nHH-1-019\n3\nOath Shield\nPersistent\n3\n2\n2/4\nDwarf\nGuard. Brace [1].\n\n\nHH-1-020\n3\nWatchtower\nPersistent\n4\n2\n3/6\nConstruct\nGuard.\n\n\nHH-1-021\n3\nTunnel Fighter\nPersistent\n4\n1\n3/4\nDwarf\nSwift.\n\n\nHH-1-022\n3\nElder Thane\nPersistent\n5\n1\n4/6\nDwarf\nAnchor. Brace [1].\n\n\nHH-1-023\n2\nStone Golem\nPersistent\n6\n1\n6/8\nConstruct\n\n\n\nHH-1-024\n3\nRockfall\nEvent\n2\n2\n\nTactic\nSwift. Deal 3 damage to a Persistent.\n\n\nHH-1-025\n3\nShield Wall\nEvent\n1\n2\n\nTactic\nSwift. Play only during a Conflict. Your side’s total Strength gets +3 in this Conflict.\n\n\nHH-1-026\n3\nAncestral Tome\nEvent\n2\n0\n\nLore\nDraw one card. Echo: Draw one card.\n\n\nHH-1-027\n3\nRune Armor\nModifier\n1\n1\n\nGear\nLinked [Dwarf]. Attached Persistent gets +3 Resilience.\n\n\nHH-1-028\n2\nCave-In\nEvent\n4\n2\n\nTactic\nVolatile. Deal 5 damage to a Persistent."
+  },
+  {
+    "objectID": "docs/horde-and-hold.html#strongholds",
+    "href": "docs/horde-and-hold.html#strongholds",
+    "title": "Horde and Hold",
     "section": "Strongholds",
-    "text": "Strongholds\nEach has 20 Integrity and one ability from Core Engine Section 10.1.\n\n\n\nCode\nName\nAbility\n\n\n\n\nCORE-0-101\nThe Open Road\nPress\n\n\nCORE-0-102\nThe Long Wall\nFortify\n\n\nCORE-0-103\nThe Quiet Library\nInsight\n\n\nCORE-0-104\nThe Deep Spring\nFlow Surge\n\n\nCORE-0-105\nThe Drill Yard\nRally\n\n\nCORE-0-106\nThe Lost Archive\nRecall\n\n\nCORE-0-107\nThe Listening Post\nDisrupt\n\n\nCORE-0-108\nThe Healing House\nMend"
+    "text": "Strongholds\nEach has 20 Integrity and one ability from Core Engine Section 10.1.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nShow as a table\n\n\n\nCode\nName\nAbility\n\n\n\n\nHH-1-101\nThe Goblin Camp\nPress\n\n\nHH-1-102\nThe Mountain Gate\nFortify\n\n\nHH-1-103\nThe Wizard’s Study\nInsight\n\n\nHH-1-104\nThe Silver Well\nFlow Surge\n\n\nHH-1-105\nThe Fighting Pit\nRally\n\n\nHH-1-106\nThe Old Graveyard\nRecall\n\n\nHH-1-107\nThe Thieves’ Den\nDisrupt\n\n\nHH-1-108\nThe Sacred Grove\nMend"
   },
   {
-    "objectID": "docs/set-0.html#test-notes",
-    "href": "docs/set-0.html#test-notes",
-    "title": "Flowhold Set 0",
-    "section": "Test notes",
-    "text": "Test notes\nResults of 4000 simulated games, Vanguard against Bastion:\n\nVanguard wins 47%, Bastion 53%.\nThe first player wins 49%.\nThe median game lasts 16 turns, counting both players. One game in ten lasts 27 turns or more.\n\nLimits of the test:\n\nThe bots are simple and look only one action ahead.\nThe bot uses Fortify after seeing the defenders, later than the rule allows. This slightly favors Bastion.\nOnly Press and Fortify were simulated. The other six Strongholds are untested.\nBastion against Bastion is slow: a median of 34 turns in a smaller test of 1000 games, run before two small cost changes to Vanguard cards.\n\nQuestions for human playtests:\n\nDo you ever choose to keep Flow for the opponent’s turn? Does it feel worthwhile?\nIs dividing damage quick and clear at the table?\nDo Quick Strike, Second Wind, and Hold the Line earn their place? The bots play them least."
+    "objectID": "docs/horde-and-hold.html#icon-credits",
+    "href": "docs/horde-and-hold.html#icon-credits",
+    "title": "Horde and Hold",
+    "section": "Icon credits",
+    "text": "Icon credits\nThe icons come from game-icons.net and are used under the Creative Commons Attribution 3.0 license. They were changed to grey fill with a black outline. The quick rules cover uses spiked-dragon-head by Delapouite.\n\n\n\nCard\nIcon\nAuthor\n\n\n\n\nGoblin Runner\ngoblin\nCaro Asercion\n\n\nOrc Raider\norc-head\nDelapouite\n\n\nEmber Shaman\nfire-bowl\nLorc\n\n\nGoblin Stalker\nhooded-assassin\nDarkZaitzev\n\n\nBlood Captain\ncrossed-axes\nLorc\n\n\nBone Catapult\ncatapult\nHeavenlyDog\n\n\nOrc Warlord\nhorned-helm\nLorc\n\n\nLast Berserker\nbarbarian\nDelapouite\n\n\nBurning Arrow\nflaming-arrow\nLorc\n\n\nWar Horn\nhunting-horn\nLorc\n\n\nRaven Scouts\nraven\nLorc\n\n\nJagged Blade\ncroc-sword\nLorc\n\n\nDragonfire\nspiked-dragon-head\nDelapouite\n\n\nBlood Frenzy\nenrage\nDelapouite\n\n\nGatekeeper\ndwarf-face\nDelapouite\n\n\nAxe Veteran\nbattle-axe\nLorc\n\n\nRune Obelisk\nobelisk\nDelapouite\n\n\nForge Healer\nanvil-impact\nLorc\n\n\nOath Shield\nbordered-shield\nLorc\n\n\nWatchtower\nwatchtower\nDelapouite\n\n\nTunnel Fighter\nmining\nLorc\n\n\nElder Thane\nthrone-king\nDelapouite\n\n\nStone Golem\nrock-golem\nDelapouite\n\n\nRockfall\nfalling-rocks\nDelapouite\n\n\nShield Wall\nvibrating-shield\nDelapouite\n\n\nAncestral Tome\nspell-book\nDelapouite\n\n\nRune Armor\nbreastplate\nLorc\n\n\nCave-In\nearth-crack\nLorc\n\n\nThe Goblin Camp\ngoblin-camp\nDelapouite\n\n\nThe Mountain Gate\ndungeon-gate\nDelapouite\n\n\nThe Wizard’s Study\nwizard-face\nDelapouite\n\n\nThe Silver Well\nwell\nDelapouite\n\n\nThe Fighting Pit\nsword-clash\nLorc\n\n\nThe Old Graveyard\ngraveyard\nDelapouite\n\n\nThe Thieves’ Den\ncloak-dagger\nLorc\n\n\nThe Sacred Grove\nholy-oak\nCathelineau"
+  },
+  {
+    "objectID": "docs/flavors.html",
+    "href": "docs/flavors.html",
+    "title": "Flavors",
+    "section": "",
+    "text": "Set 0 is the universal set. It has no setting, so it can take any. A flavor gives the same cards new names, art, and mood. Costs, numbers, and effects never change, so if you know one flavor, you can play them all."
+  },
+  {
+    "objectID": "docs/flavors.html#available-now",
+    "href": "docs/flavors.html#available-now",
+    "title": "Flavors",
+    "section": "Available now",
+    "text": "Available now\n\n\n\n\nHorde and Hold\nFantasy: goblins and orcs against dwarves.\nSee the cards Print it\n\n\n\n\n\nUniversal set\nThe same cards, with no setting.\nSee the cards Print it\n\n\n\nCompare the two cards above. Dragonfire and Breach have the same cost, the same Flow Value, and the same effect."
+  },
+  {
+    "objectID": "docs/flavors.html#make-your-own",
+    "href": "docs/flavors.html#make-your-own",
+    "title": "Flavors",
+    "section": "Make your own",
+    "text": "Make your own\nA flavor is one text file. The file of Horde and Hold shows how it works: for each card it has a name, an icon, and a line of flavor text. The repository explains how to turn it into cards to print.\nFlowhold uses the CC BY-SA 4.0 license. You can publish and sell your flavor if you credit the original and share yours under the same license."
   }
 ]

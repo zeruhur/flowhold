@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-a22eca0334ad73cb69a5a04dbd2e291c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-42dbbfc47ab3202e0a210ed9e7fa3004.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-a22eca0334ad73cb69a5a04dbd2e291c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-cf92a4608ad4e70c315a66d4a3a50313.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-0c386e19443894c98a23d814b2a22f6d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-cf92a4608ad4e70c315a66d4a3a50313.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -79,9 +79,26 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<style>
+
+      .quarto-title-block .quarto-title-banner h1,
+      .quarto-title-block .quarto-title-banner h2,
+      .quarto-title-block .quarto-title-banner h3,
+      .quarto-title-block .quarto-title-banner h4,
+      .quarto-title-block .quarto-title-banner h5,
+      .quarto-title-block .quarto-title-banner h6
+      {
+        color: #FFFFFF;
+      }
+
+      .quarto-title-block .quarto-title-banner {
+        color: #FFFFFF;
+background: #12505C;
+      }
+</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,700;1,400;1,700&amp;family=Barlow+Condensed:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,700;1,400;1,700&amp;family=Barlow+Condensed:wght@600;700&amp;family=Almendra:wght@700&amp;display=swap" rel="stylesheet">
 
 
 </head>
@@ -259,10 +276,14 @@ ul.task-list li input[type="checkbox"] {
   </script>
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../docs/assets/logo.svg" alt="" class="navbar-logo light-content">
+    <img src="../docs/assets/logo.svg" alt="" class="navbar-logo dark-content">
+    </a>
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">Flowhold</span>
     </a>
@@ -286,11 +307,11 @@ ul.task-list li input[type="checkbox"] {
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../docs/set-0.html"> 
-<span class="menu-text">Set 0</span></a>
+<span class="menu-text">Universal set</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../docs/horde-and-hold.html"> 
-<span class="menu-text">Horde and Hold</span></a>
+    <a class="nav-link" href="../docs/flavors.html"> 
+<span class="menu-text">Flavors</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
@@ -309,7 +330,23 @@ ul.task-list li input[type="checkbox"] {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-body">
+      <h1 class="title">Print and Play</h1>
+                      </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta">
+
+      
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
@@ -326,52 +363,34 @@ ul.task-list li input[type="checkbox"] {
 <div class="toc-actions"><ul><li><a href="https://github.com/zeruhur/flowhold/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div></nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
-
-
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Print and Play</h1>
-</div>
+<main class="content quarto-banner-title-block" id="quarto-document-content" tabindex="-1">
 
 
 
-<div class="quarto-title-meta">
 
-    
-  
-    
-  </div>
-  
-
-
-</header>
 
 
 <p>You need a printer, scissors or a cutter, and some small counters.</p>
-<p>There are two versions of the same game. The rules, numbers, and effects are identical, so choose the one you like.</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Version</th>
-<th>Cards (10 A4 sheets)</th>
-<th>Quick rules (1 A4 sheet)</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><strong>Set 0</strong>, no setting</td>
-<td><a href="../dist/Flowhold_Set_0_Print_and_Play.pdf">Cards (PDF)</a></td>
-<td><a href="../dist/Flowhold_Quick_Rules_Pocketmod.pdf">Booklet (PDF)</a></td>
-</tr>
-<tr class="even">
-<td><strong>Horde and Hold</strong>, fantasy</td>
-<td><a href="../dist/Flowhold_Horde_and_Hold_Print_and_Play.pdf">Cards (PDF)</a></td>
-<td><a href="../dist/Flowhold_Horde_and_Hold_Quick_Rules_Pocketmod.pdf">Booklet (PDF)</a></td>
-</tr>
-</tbody>
-</table>
-<p>Each card file has two 40-card decks, eight Strongholds, the Escalation Track, and a turn summary. All files are black and white and use little ink.</p>
+<p>Print the universal set, or a <a href="../docs/flavors.html">flavor</a> of it. The rules, numbers, and effects are identical, so choose the one you like. You only need one.</p>
+<div class="versions">
+<div class="version version-core">
+<p><img src="assets/cards/core-0-004.png" class="img-fluid" alt="Pathfinder, a Set 0 card"></p>
+<section id="universal-set" class="level3">
+<h3 class="anchored" data-anchor-id="universal-set">Universal set</h3>
+<p>No setting, geometric art.</p>
+<p><a href="../dist/Flowhold_Set_0_Print_and_Play.pdf" class="go">Cards, 10 sheets</a> <a href="../dist/Flowhold_Quick_Rules_Pocketmod.pdf" class="go quiet">Quick rules, 1 sheet</a></p>
+</section>
+</div>
+<div class="version version-horde">
+<p><img src="assets/cards/hh-1-004.png" class="img-fluid" alt="Goblin Stalker, a Horde and Hold card"></p>
+<section id="horde-and-hold" class="level3">
+<h3 class="anchored" data-anchor-id="horde-and-hold">Horde and Hold</h3>
+<p>Fantasy: goblins and orcs against dwarves.</p>
+<p><a href="../dist/Flowhold_Horde_and_Hold_Print_and_Play.pdf" class="go">Cards, 10 sheets</a> <a href="../dist/Flowhold_Horde_and_Hold_Quick_Rules_Pocketmod.pdf" class="go quiet">Quick rules, 1 sheet</a></p>
+</section>
+</div>
+</div>
+<p>Each card file has a fast deck and a slow deck of 40 cards, eight Strongholds, the Escalation Track, and a turn summary. All files are A4 PDFs, in black and white, and use little ink.</p>
 <section id="cards" class="level2">
 <h2 class="anchored" data-anchor-id="cards">Cards</h2>
 <ol type="1">
@@ -396,7 +415,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="start-a-game" class="level2">
 <h2 class="anchored" data-anchor-id="start-a-game">Start a game</h2>
-<p>With Set 0, one player takes <strong>Vanguard</strong> with The Open Road and the other takes <strong>Bastion</strong> with The Long Wall. With Horde and Hold, use the <strong>Horde</strong> with The Goblin Camp and the <strong>Hold</strong> with The Mountain Gate. The quick rules cover the setup. The <a href="../docs/core-engine.html">Core Engine</a> has the complete rules.</p>
+<p>With the universal set, one player takes <strong>Vanguard</strong> with The Open Road and the other takes <strong>Bastion</strong> with The Long Wall. With Horde and Hold, use the <strong>Horde</strong> with The Goblin Camp and the <strong>Hold</strong> with The Mountain Gate. The quick rules cover the setup. The <a href="../docs/core-engine.html">Core Engine</a> has the complete rules.</p>
 </section>
 <section id="tell-us-how-it-went" class="level2">
 <h2 class="anchored" data-anchor-id="tell-us-how-it-went">Tell us how it went</h2>

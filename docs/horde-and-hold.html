@@ -8,7 +8,7 @@
 
 <meta name="author" content="Roberto Bisceglie">
 
-<title>Flowhold: Horde and Hold – Flowhold</title>
+<title>Horde and Hold – Flowhold</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-a22eca0334ad73cb69a5a04dbd2e291c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-42dbbfc47ab3202e0a210ed9e7fa3004.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-a22eca0334ad73cb69a5a04dbd2e291c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-cf92a4608ad4e70c315a66d4a3a50313.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-0c386e19443894c98a23d814b2a22f6d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-cf92a4608ad4e70c315a66d4a3a50313.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -80,14 +80,31 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<style>
+
+      .quarto-title-block .quarto-title-banner h1,
+      .quarto-title-block .quarto-title-banner h2,
+      .quarto-title-block .quarto-title-banner h3,
+      .quarto-title-block .quarto-title-banner h4,
+      .quarto-title-block .quarto-title-banner h5,
+      .quarto-title-block .quarto-title-banner h6
+      {
+        color: #FFFFFF;
+      }
+
+      .quarto-title-block .quarto-title-banner {
+        color: #FFFFFF;
+background: #5E1B2B;
+      }
+</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,700;1,400;1,700&amp;family=Barlow+Condensed:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,700;1,400;1,700&amp;family=Barlow+Condensed:wght@600;700&amp;family=Almendra:wght@700&amp;display=swap" rel="stylesheet">
 
 
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed horde-and-hold quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -260,10 +277,14 @@ ul.task-list li input[type="checkbox"] {
   </script>
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../docs/assets/logo.svg" alt="" class="navbar-logo light-content">
+    <img src="../docs/assets/logo.svg" alt="" class="navbar-logo dark-content">
+    </a>
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">Flowhold</span>
     </a>
@@ -287,11 +308,11 @@ ul.task-list li input[type="checkbox"] {
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../docs/set-0.html"> 
-<span class="menu-text">Set 0</span></a>
+<span class="menu-text">Universal set</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link active" href="../docs/horde-and-hold.html" aria-current="page"> 
-<span class="menu-text">Horde and Hold</span></a>
+    <a class="nav-link" href="../docs/flavors.html"> 
+<span class="menu-text">Flavors</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
@@ -310,7 +331,30 @@ ul.task-list li input[type="checkbox"] {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-body">
+      <h1 class="title">Horde and Hold</h1>
+            <p class="subtitle lead">A Fantasy Flavor for Flowhold</p>
+                      </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta">
+
+      <div>
+      <div class="quarto-title-meta-heading">Author</div>
+      <div class="quarto-title-meta-contents">
+               <p>Roberto Bisceglie </p>
+            </div>
+    </div>
+      
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
@@ -326,40 +370,63 @@ ul.task-list li input[type="checkbox"] {
 <div class="toc-actions"><ul><li><a href="https://github.com/zeruhur/flowhold/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div><div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="horde-and-hold.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li><li><a href="horde-and-hold.docx"><i class="bi bi-file-word"></i>MS Word</a></li><li><a href="horde-and-hold.odt"><i class="bi bi-file"></i>OpenOffice</a></li><li><a href="horde-and-hold.epub"><i class="bi bi-file"></i>ePub</a></li></ul></div></nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
-
-
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Flowhold: Horde and Hold</h1>
-<p class="subtitle lead">A Fantasy Version of Set 0</p>
-</div>
+<main class="content quarto-banner-title-block" id="quarto-document-content" tabindex="-1">
 
 
 
-<div class="quarto-title-meta">
-
-    <div>
-    <div class="quarto-title-meta-heading">Author</div>
-    <div class="quarto-title-meta-contents">
-             <p>Roberto Bisceglie </p>
-          </div>
-  </div>
-    
-  
-    
-  </div>
-  
 
 
-</header>
 
-
-<p>The mountain has one gate, two armies, and not enough room for both. Horde and Hold is <a href="../docs/set-0.html">Set 0</a> with a fantasy flavor: ten sheets of nine cards, ready to print.</p>
-<p>Every number and effect is identical to Set 0, so the test results of Set 0 also apply here. Use one version or the other, and do not mix their cards in the same deck: the same card would have two names, and that breaks the limit of 3 copies.</p>
+<p>The mountain has one gate, two armies, and not enough room for both. Horde and Hold is a fantasy flavor for <a href="../docs/set-0.html">Set 0</a>, the universal set: new names, art, and mood for the same cards.</p>
+<p>Every number and effect is identical to the universal set, so its test results also apply here. Do not mix cards from different flavors in the same deck: the same card would have two names, and that breaks the limit of 3 copies.</p>
 <section id="horde" class="level2">
 <h2 class="anchored" data-anchor-id="horde">Horde</h2>
-<p><strong>Stronghold:</strong> The Goblin Camp (Press). The fast deck. Goblins and orcs attack early and spend their Flow every turn. When their Integrity is low, the Surge effects switch on.</p>
+<p><strong>Stronghold:</strong> The Goblin Camp (Press). The fast side. Goblins and orcs attack early and spend their Flow every turn. When their Integrity is low, the Surge effects switch on.</p>
+<div class="card-gallery">
+<div class="game-card">
+<img src="assets/cards/hh-1-001.png" loading="lazy" width="238" height="333" alt="Goblin Runner, Persistent, Cost 1. ">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-002.png" loading="lazy" width="238" height="333" alt="Orc Raider, Persistent, Cost 2. ">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-003.png" loading="lazy" width="238" height="333" alt="Ember Shaman, Persistent, Cost 2. Echo: Deal 1 damage to a Persistent.">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-004.png" loading="lazy" width="238" height="333" alt="Goblin Stalker, Persistent, Cost 3. Anchor.">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-005.png" loading="lazy" width="238" height="333" alt="Blood Captain, Persistent, Cost 3. Surge [10]: Draw one card.">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-006.png" loading="lazy" width="238" height="333" alt="Bone Catapult, Persistent, Cost 4. ">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-007.png" loading="lazy" width="238" height="333" alt="Orc Warlord, Persistent, Cost 5. Brace [1].">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-008.png" loading="lazy" width="238" height="333" alt="Last Berserker, Persistent, Cost 6. Volatile.">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-009.png" loading="lazy" width="238" height="333" alt="Burning Arrow, Event, Cost 1. Swift. Deal 2 damage to a Persistent.">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-010.png" loading="lazy" width="238" height="333" alt="War Horn, Event, Cost 1. Swift. Play only during a Conflict. Your side’s total Strength gets +3 in this Conflict.">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-011.png" loading="lazy" width="238" height="333" alt="Raven Scouts, Event, Cost 2. Draw two cards.">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-012.png" loading="lazy" width="238" height="333" alt="Jagged Blade, Modifier, Cost 1. Linked [Orc]. Attached Persistent gets +2 Strength.">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-013.png" loading="lazy" width="238" height="333" alt="Dragonfire, Event, Cost 2. Deal 2 damage to the opponent’s Stronghold. Surge [10]: Deal 2 more.">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-014.png" loading="lazy" width="238" height="333" alt="Blood Frenzy, Event, Cost 1. Ready one Committed Persistent you control.">
+</div>
+</div>
+<details class="card-table"><summary>Show as a table</summary>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 17%">
@@ -542,10 +609,56 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
+</details>
 </section>
 <section id="hold" class="level2">
 <h2 class="anchored" data-anchor-id="hold">Hold</h2>
-<p><strong>Stronghold:</strong> The Mountain Gate (Fortify). The slow deck. Dwarves block with Guards, keep some Flow for reactions, and win with large Persistents. Tunnel Fighter can enter play in the middle of a Conflict and defend at once.</p>
+<p><strong>Stronghold:</strong> The Mountain Gate (Fortify). The slow side. Dwarves block with Guards, keep some Flow for reactions, and win with large Persistents. Tunnel Fighter can enter play in the middle of a Conflict and defend at once.</p>
+<div class="card-gallery">
+<div class="game-card">
+<img src="assets/cards/hh-1-015.png" loading="lazy" width="238" height="333" alt="Gatekeeper, Persistent, Cost 1. Guard.">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-016.png" loading="lazy" width="238" height="333" alt="Axe Veteran, Persistent, Cost 2. ">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-017.png" loading="lazy" width="238" height="333" alt="Rune Obelisk, Persistent, Cost 2. Reaction, Commit this card: The attackers’ total Strength gets -2 in this Conflict.">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-018.png" loading="lazy" width="238" height="333" alt="Forge Healer, Persistent, Cost 3. 1 Flow, Commit this card: Remove up to 2 damage from a Persistent you control.">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-019.png" loading="lazy" width="238" height="333" alt="Oath Shield, Persistent, Cost 3. Guard. Brace [1].">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-020.png" loading="lazy" width="238" height="333" alt="Watchtower, Persistent, Cost 4. Guard.">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-021.png" loading="lazy" width="238" height="333" alt="Tunnel Fighter, Persistent, Cost 4. Swift.">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-022.png" loading="lazy" width="238" height="333" alt="Elder Thane, Persistent, Cost 5. Anchor. Brace [1].">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-023.png" loading="lazy" width="238" height="333" alt="Stone Golem, Persistent, Cost 6. ">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-024.png" loading="lazy" width="238" height="333" alt="Rockfall, Event, Cost 2. Swift. Deal 3 damage to a Persistent.">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-025.png" loading="lazy" width="238" height="333" alt="Shield Wall, Event, Cost 1. Swift. Play only during a Conflict. Your side’s total Strength gets +3 in this Conflict.">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-026.png" loading="lazy" width="238" height="333" alt="Ancestral Tome, Event, Cost 2. Draw one card. Echo: Draw one card.">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-027.png" loading="lazy" width="238" height="333" alt="Rune Armor, Modifier, Cost 1. Linked [Dwarf]. Attached Persistent gets +3 Resilience.">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-028.png" loading="lazy" width="238" height="333" alt="Cave-In, Event, Cost 4. Volatile. Deal 5 damage to a Persistent.">
+</div>
+</div>
+<details class="card-table"><summary>Show as a table</summary>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 17%">
@@ -728,10 +841,38 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
+</details>
 </section>
 <section id="strongholds" class="level2">
 <h2 class="anchored" data-anchor-id="strongholds">Strongholds</h2>
 <p>Each has 20 Integrity and one ability from Core Engine Section 10.1.</p>
+<div class="card-gallery">
+<div class="game-card">
+<img src="assets/cards/hh-1-101.png" loading="lazy" width="238" height="333" alt="The Goblin Camp, Stronghold, Press">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-102.png" loading="lazy" width="238" height="333" alt="The Mountain Gate, Stronghold, Fortify">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-103.png" loading="lazy" width="238" height="333" alt="The Wizard’s Study, Stronghold, Insight">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-104.png" loading="lazy" width="238" height="333" alt="The Silver Well, Stronghold, Flow Surge">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-105.png" loading="lazy" width="238" height="333" alt="The Fighting Pit, Stronghold, Rally">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-106.png" loading="lazy" width="238" height="333" alt="The Old Graveyard, Stronghold, Recall">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-107.png" loading="lazy" width="238" height="333" alt="The Thieves’ Den, Stronghold, Disrupt">
+</div>
+<div class="game-card">
+<img src="assets/cards/hh-1-108.png" loading="lazy" width="238" height="333" alt="The Sacred Grove, Stronghold, Mend">
+</div>
+</div>
+<details class="card-table"><summary>Show as a table</summary>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -783,10 +924,11 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
+</details>
 </section>
 <section id="icon-credits" class="level2">
 <h2 class="anchored" data-anchor-id="icon-credits">Icon credits</h2>
-<p>The icons come from <a href="https://game-icons.net">game-icons.net</a> and are used under the <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0 license</a>. They were changed to grey fill with a black outline. The quick rules cover uses the Dragonfire icon.</p>
+<p>The icons come from <a href="https://game-icons.net">game-icons.net</a> and are used under the <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0 license</a>. They were changed to grey fill with a black outline. The quick rules cover uses <a href="https://game-icons.net/1x1/delapouite/spiked-dragon-head.html">spiked-dragon-head</a> by Delapouite.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
