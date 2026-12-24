@@ -1,0 +1,42 @@
+{
+ "cards": [
+  {"code": "CORE-0-001", "name": "Eager Runner", "type": "Persistent", "cost": 1, "flow": 1, "strength": 2, "resilience": 1, "traits": "Runner", "text": "", "copies": 3, "deck": "Vanguard", "m": {}},
+  {"code": "CORE-0-002", "name": "Line Breaker", "type": "Persistent", "cost": 2, "flow": 1, "strength": 3, "resilience": 2, "traits": "Soldier", "text": "", "copies": 3, "deck": "Vanguard", "m": {}},
+  {"code": "CORE-0-003", "name": "Torchbearer", "type": "Persistent", "cost": 2, "flow": 1, "strength": 2, "resilience": 2, "traits": "Soldier", "text": "Echo: Deal 1 damage to a Persistent.", "copies": 3, "deck": "Vanguard", "m": {"echo": "hit1"}},
+  {"code": "CORE-0-004", "name": "Pathfinder", "type": "Persistent", "cost": 3, "flow": 1, "strength": 3, "resilience": 3, "traits": "Runner", "text": "Anchor.", "copies": 3, "deck": "Vanguard", "m": {"anchor": 1}},
+  {"code": "CORE-0-005", "name": "Siege Captain", "type": "Persistent", "cost": 3, "flow": 1, "strength": 3, "resilience": 3, "traits": "Soldier", "text": "Surge [10]: Draw one card.", "copies": 3, "deck": "Vanguard", "m": {"surgeDraw": 10}},
+  {"code": "CORE-0-006", "name": "Battering Ram", "type": "Persistent", "cost": 4, "flow": 2, "strength": 5, "resilience": 3, "traits": "Structure", "text": "", "copies": 3, "deck": "Vanguard", "m": {}},
+  {"code": "CORE-0-007", "name": "Banner Champion", "type": "Persistent", "cost": 5, "flow": 1, "strength": 5, "resilience": 5, "traits": "Soldier", "text": "Brace [1].", "copies": 3, "deck": "Vanguard", "m": {"brace": 1}},
+  {"code": "CORE-0-008", "name": "Last Charge", "type": "Persistent", "cost": 6, "flow": 1, "strength": 7, "resilience": 5, "traits": "Soldier", "text": "Volatile.", "copies": 2, "deck": "Vanguard", "m": {"vol": 1}},
+  {"code": "CORE-0-009", "name": "Quick Strike", "type": "Event", "cost": 1, "flow": 2, "strength": 0, "resilience": 0, "traits": "Tactic", "text": "Swift. Deal 2 damage to a Persistent.", "copies": 3, "deck": "Vanguard", "m": {"sw": 1, "k": "hit", "v": 2}},
+  {"code": "CORE-0-010", "name": "Battle Cry", "type": "Event", "cost": 1, "flow": 2, "strength": 0, "resilience": 0, "traits": "Tactic", "text": "Swift. Play only during a Conflict. Your side's total Strength gets +3 in this Conflict.", "copies": 3, "deck": "Vanguard", "m": {"sw": 1, "k": "pump", "v": 3}},
+  {"code": "CORE-0-011", "name": "Field Report", "type": "Event", "cost": 2, "flow": 1, "strength": 0, "resilience": 0, "traits": "Order", "text": "Draw two cards.", "copies": 3, "deck": "Vanguard", "m": {"k": "draw", "v": 2}},
+  {"code": "CORE-0-012", "name": "Sharpened Edge", "type": "Modifier", "cost": 1, "flow": 1, "strength": 0, "resilience": 0, "traits": "Gear", "text": "Linked [Soldier]. Attached Persistent gets +2 Strength.", "copies": 3, "deck": "Vanguard", "m": {"link": "Soldier", "ms": 2}},
+  {"code": "CORE-0-013", "name": "Breach", "type": "Event", "cost": 2, "flow": 2, "strength": 0, "resilience": 0, "traits": "Tactic", "text": "Deal 2 damage to the opponent's Stronghold. Surge [10]: Deal 2 more.", "copies": 2, "deck": "Vanguard", "m": {"k": "burn", "v": 2}},
+  {"code": "CORE-0-014", "name": "Second Wind", "type": "Event", "cost": 1, "flow": 1, "strength": 0, "resilience": 0, "traits": "Order", "text": "Ready one Committed Persistent you control.", "copies": 3, "deck": "Vanguard", "m": {"k": "ready"}},
+  {"code": "CORE-0-015", "name": "Gate Warden", "type": "Persistent", "cost": 1, "flow": 1, "strength": 1, "resilience": 3, "traits": "Keeper", "text": "Guard.", "copies": 3, "deck": "Bastion", "m": {"g": 1}},
+  {"code": "CORE-0-016", "name": "Watchman", "type": "Persistent", "cost": 2, "flow": 1, "strength": 2, "resilience": 3, "traits": "Keeper", "text": "", "copies": 3, "deck": "Bastion", "m": {}},
+  {"code": "CORE-0-017", "name": "Signal Tower", "type": "Persistent", "cost": 2, "flow": 1, "strength": 0, "resilience": 4, "traits": "Structure", "text": "Reaction, Commit this card: The attackers' total Strength gets -2 in this Conflict.", "copies": 3, "deck": "Bastion", "m": {"sig": 2}},
+  {"code": "CORE-0-018", "name": "Mason", "type": "Persistent", "cost": 3, "flow": 2, "strength": 2, "resilience": 4, "traits": "Keeper", "text": "1 Flow, Commit this card: Remove up to 2 damage from a Persistent you control.", "copies": 3, "deck": "Bastion", "m": {"heal": 2}},
+  {"code": "CORE-0-019", "name": "Shield Bearer", "type": "Persistent", "cost": 3, "flow": 2, "strength": 2, "resilience": 4, "traits": "Keeper", "text": "Guard. Brace [1].", "copies": 3, "deck": "Bastion", "m": {"g": 1, "brace": 1}},
+  {"code": "CORE-0-020", "name": "Stone Tower", "type": "Persistent", "cost": 4, "flow": 2, "strength": 3, "resilience": 6, "traits": "Structure", "text": "Guard.", "copies": 3, "deck": "Bastion", "m": {"g": 1}},
+  {"code": "CORE-0-021", "name": "Night Watch", "type": "Persistent", "cost": 4, "flow": 1, "strength": 3, "resilience": 4, "traits": "Keeper", "text": "Swift.", "copies": 3, "deck": "Bastion", "m": {"sw": 1}},
+  {"code": "CORE-0-022", "name": "Old Guardian", "type": "Persistent", "cost": 5, "flow": 1, "strength": 4, "resilience": 6, "traits": "Keeper", "text": "Anchor. Brace [1].", "copies": 3, "deck": "Bastion", "m": {"anchor": 1, "brace": 1}},
+  {"code": "CORE-0-023", "name": "Colossus", "type": "Persistent", "cost": 6, "flow": 1, "strength": 6, "resilience": 8, "traits": "Structure", "text": "", "copies": 2, "deck": "Bastion", "m": {}},
+  {"code": "CORE-0-024", "name": "Falling Stones", "type": "Event", "cost": 2, "flow": 2, "strength": 0, "resilience": 0, "traits": "Tactic", "text": "Swift. Deal 3 damage to a Persistent.", "copies": 3, "deck": "Bastion", "m": {"sw": 1, "k": "hit", "v": 3}},
+  {"code": "CORE-0-025", "name": "Hold the Line", "type": "Event", "cost": 1, "flow": 2, "strength": 0, "resilience": 0, "traits": "Tactic", "text": "Swift. Play only during a Conflict. Your side's total Strength gets +3 in this Conflict.", "copies": 3, "deck": "Bastion", "m": {"sw": 1, "k": "pump", "v": 3}},
+  {"code": "CORE-0-026", "name": "Old Records", "type": "Event", "cost": 2, "flow": 0, "strength": 0, "resilience": 0, "traits": "Order", "text": "Draw one card. Echo: Draw one card.", "copies": 3, "deck": "Bastion", "m": {"k": "draw", "v": 1, "echo": "draw"}},
+  {"code": "CORE-0-027", "name": "Reinforced Plate", "type": "Modifier", "cost": 1, "flow": 1, "strength": 0, "resilience": 0, "traits": "Gear", "text": "Linked [Keeper]. Attached Persistent gets +3 Resilience.", "copies": 3, "deck": "Bastion", "m": {"link": "Keeper", "mr": 3}},
+  {"code": "CORE-0-028", "name": "Collapse", "type": "Event", "cost": 4, "flow": 2, "strength": 0, "resilience": 0, "traits": "Tactic", "text": "Volatile. Deal 5 damage to a Persistent.", "copies": 2, "deck": "Bastion", "m": {"k": "hit", "v": 5, "vol": 1}}
+ ],
+ "strongholds": [
+  ["The Open Road", "Press"],
+  ["The Long Wall", "Fortify"],
+  ["The Quiet Library", "Insight"],
+  ["The Deep Spring", "Flow Surge"],
+  ["The Drill Yard", "Rally"],
+  ["The Lost Archive", "Recall"],
+  ["The Listening Post", "Disrupt"],
+  ["The Healing House", "Mend"]
+ ]
+}

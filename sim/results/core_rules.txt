@@ -1,0 +1,11 @@
+v0.1 as written            turns med 3 p90 5 | P1 62.0% | leader@T6 wins 88.5% | nonactive acts/turn 0.39 | reacts/conf 0.01 | blocked 0.6% free 64.2% wound 25.8% | notch 4.00 | opp Flow 0.00  | stall 0.0%
+v0.1 + entry rule          turns med 10 p90 13 | P1 53.3% | leader@T6 wins 78.0% | nonactive acts/turn 0.15 | reacts/conf 0.03 | blocked 23.6% free 75.7% wound 1.8% | notch 3.69 | opp Flow 0.00  | stall 0.0%
+entry + Flow               turns med 10 p90 14 | P1 51.4% | leader@T6 wins 79.1% | nonactive acts/turn 0.14 | reacts/conf 0.05 | blocked 24.4% free 71.5% wound 2.4% | notch 3.68 | opp Flow 0.18  | stall 0.0%
+entry + Conflict           turns med 16 p90 25 | P1 51.0% | leader@T6 wins 63.7% | nonactive acts/turn 0.11 | reacts/conf 0.04 | blocked 55.8% free 0.0% wound 61.2% | notch 3.43 | opp Flow 0.00  | stall 0.4%
+ALL THREE (v0.2)           turns med 16 p90 26 | P1 49.7% | leader@T6 wins 63.3% | nonactive acts/turn 0.10 | reacts/conf 0.07 | blocked 56.3% free 0.0% wound 61.0% | notch 3.45 | opp Flow 0.33  | stall 0.6%
+v0.2, spill damage         turns med 17 p90 27 | P1 50.0% | leader@T6 wins 61.1% | nonactive acts/turn 0.09 | reacts/conf 0.05 | blocked 60.8% free 0.0% wound 61.8% | notch 3.41 | opp Flow 0.34  | stall 0.9%
+v0.2, escalation table     turns med 16 p90 26 | P1 49.3% | leader@T6 wins 63.4% | nonactive acts/turn 0.10 | reacts/conf 0.07 | blocked 56.2% free 0.0% wound 61.3% | notch 3.21 | opp Flow 0.29  | stall 0.5%
+v0.2, hand 4               turns med 17 p90 26 | P1 49.4% | leader@T6 wins 63.7% | nonactive acts/turn 0.08 | reacts/conf 0.07 | blocked 56.5% free 0.0% wound 60.5% | notch 3.46 | opp Flow 0.31  | stall 0.4%
+v0.2, hand 6               turns med 16 p90 25 | P1 51.5% | leader@T6 wins 62.5% | nonactive acts/turn 0.11 | reacts/conf 0.07 | blocked 57.1% free 0.0% wound 61.8% | notch 3.42 | opp Flow 0.39  | stall 0.9%
+v0.2, 2nd player +1        turns med 16 p90 25 | P1 57.9% | leader@T6 wins 69.9% | nonactive acts/turn 0.09 | reacts/conf 0.08 | blocked 57.0% free 0.0% wound 60.3% | notch 3.44 | opp Flow 0.31  | stall 0.4%
+v0.2, holder vs spender    turns med 16 p90 26 | P1 49.9% | leader@T6 wins 64.2% | nonactive acts/turn 0.11 | reacts/conf 0.07 | blocked 56.3% free 0.0% wound 60.9% | notch 3.45 | opp Flow 0.36 | holder wins 50.0% | stall 0.6%

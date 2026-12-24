@@ -1,0 +1,9 @@
+{
+  "name": "flowhold-print",
+  "private": true,
+  "description": "Fonts for the Flowhold print and play files",
+  "dependencies": {
+    "@fontsource/barlow": "^5.0.0",
+    "@fontsource/barlow-condensed": "^5.0.0"
+  }
+}

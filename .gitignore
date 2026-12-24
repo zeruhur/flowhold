@@ -1,0 +1,4 @@
+node_modules/
+print/*.html
+__pycache__/
+.DS_Store
