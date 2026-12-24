@@ -7,12 +7,31 @@ You need a printer, scissors or a cutter, and some small counters.
 
 There are two versions of the same game. The rules, numbers, and effects are identical, so choose the one you like.
 
-| Version | Cards (10 A4 sheets) | Quick rules (1 A4 sheet) |
-|---|---|---|
-| **Set 0**, no setting | [Cards (PDF)](../dist/Flowhold_Set_0_Print_and_Play.pdf) | [Booklet (PDF)](../dist/Flowhold_Quick_Rules_Pocketmod.pdf) |
-| **Horde and Hold**, fantasy | [Cards (PDF)](../dist/Flowhold_Horde_and_Hold_Print_and_Play.pdf) | [Booklet (PDF)](../dist/Flowhold_Horde_and_Hold_Quick_Rules_Pocketmod.pdf) |
+::: {.versions}
+::: {.version .version-core}
+![](assets/cards/core-0-004.png){fig-alt="Pathfinder, a Set 0 card"}
 
-Each card file has two 40-card decks, eight Strongholds, the Escalation Track, and a turn summary. All files are black and white and use little ink.
+### Set 0
+
+No setting, geometric art.
+
+[Cards, 10 sheets](../dist/Flowhold_Set_0_Print_and_Play.pdf){.go}
+[Quick rules, 1 sheet](../dist/Flowhold_Quick_Rules_Pocketmod.pdf){.go .quiet}
+:::
+
+::: {.version .version-fantasy}
+![](assets/cards/hh-1-004.png){fig-alt="Goblin Stalker, a Horde and Hold card"}
+
+### Horde and Hold
+
+Goblins and orcs against dwarves.
+
+[Cards, 10 sheets](../dist/Flowhold_Horde_and_Hold_Print_and_Play.pdf){.go}
+[Quick rules, 1 sheet](../dist/Flowhold_Horde_and_Hold_Quick_Rules_Pocketmod.pdf){.go .quiet}
+:::
+:::
+
+Each card file has two 40-card decks, eight Strongholds, the Escalation Track, and a turn summary. All files are A4 PDFs, in black and white, and use little ink.
 
 ## Cards
 

@@ -1,42 +1,158 @@
 /*-- scss:defaults --*/
 
-// Trade dress fonts (mirror typst-template.typ)
-$font-family-sans-serif: "Barlow", sans-serif;
-$font-family-base:        "Barlow", sans-serif;
-$headings-font-family:    "Barlow Condensed", sans-serif;
-$headings-font-weight:    700;
+// Flow is saffron, Hold is teal. Horde and Hold adds oxblood.
+$saffron: #F5B32B;
+$teal: #12505C;
+$oxblood: #5E1B2B;
+$ink: #0E2A30;
 
-// Black navigation bars
-$navbar-bg: #000000;
+$font-family-sans-serif: "Barlow", sans-serif;
+$font-family-base: "Barlow", sans-serif;
+$headings-font-family: "Barlow Condensed", sans-serif;
+$headings-font-weight: 700;
+$font-size-root: 17px;
+$navbar-bg: $ink;
 $navbar-fg: #ffffff;
+$navbar-hl: $saffron;
 
 /*-- scss:rules --*/
 
-// Navbar inherits body font in Bootstrap — override explicitly
-.navbar,
-.navbar .nav-link,
-.navbar-brand {
-  font-family: "Barlow Condensed", sans-serif;
+body { --link: #{$teal}; --line: #c9d6d8; }
+body.quarto-dark { --link: #{$saffron}; --line: #3d5257; background: #0b1f24; }
+
+main a:not(.go) { color: var(--link); }
+.sidebar nav[role="doc-toc"] ul > li > a.active, .sidebar nav[role="doc-toc"] ul > li > a:hover { color: var(--link) !important; border-left-color: $saffron !important; font-weight: 700; }
+:focus-visible { outline: 3px solid $saffron; outline-offset: 3px; }
+
+.navbar {
+  background: $ink !important;
+  box-shadow: none;
+  .navbar-title, .nav-link { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 1.15rem; }
+  .navbar-title { font-size: 1.4rem; }
+  .nav-link.active { color: $saffron !important; }
+  .navbar-logo { max-height: 30px; padding-right: .5rem; }
 }
 
-// Document title: Barlow Condensed Bold (matches PDF cover weight)
-.quarto-title h1,
-h1.title {
-  font-family: "Barlow Condensed", sans-serif;
-  font-weight: 700;
-}
-
-// Footer mirrors navbar
 .nav-footer {
-  background-color: #000000;
-  color: rgba(255, 255, 255, 0.8);
-  font-family: "Barlow Condensed", sans-serif;
-
-  a {
-    color: rgba(255, 255, 255, 0.7);
-    &:hover { color: #ffffff; }
-  }
+  background: $ink !important;
+  border: 0;
+  color: #d5e2e4;
+  a, a:hover { color: #fff; }
 }
+
+// Page titles
+.quarto-title-banner {
+  padding-block: 2.6rem 2.4rem;
+  margin-bottom: 2.2rem;
+  h1.title { font-size: clamp(2.6rem, 6vw, 4.4rem); font-weight: 700; line-height: .95; }
+  .subtitle { font-size: 1.3rem; opacity: 1; }
+}
+.fantasy, .home .fantasy-band, .version-fantasy {
+  h1.title, h2, h3 { font-family: "Almendra", serif; }
+}
+main h2 { border-bottom: 0; font-size: 2rem; }
+main.content > section, main section.level2 { margin-top: 2.5rem; }
+
+// Buttons
+.go {
+  display: inline-block;
+  padding: .6rem 1.4rem .7rem;
+  background: $saffron;
+  color: $ink !important;
+  font: 700 1.25rem/1.1 "Barlow Condensed", sans-serif;
+  text-decoration: none;
+  border-radius: 4px;
+  &:hover { background: #ffc94f; }
+  &.quiet { background: transparent; color: #fff !important; box-shadow: inset 0 0 0 2px #fff; &:hover { background: rgba(255, 255, 255, .15); } }
+}
+
+main.home, #quarto-content:has(main.home) { margin-top: 0 !important; padding-top: 0 !important; }
+
+// Home: the name splits where the two decks meet
+.hero {
+  background: linear-gradient(90deg, $saffron 50%, $teal 50%);
+  overflow: hidden;
+  text-align: center;
+  h1 { margin: 0; font-size: clamp(5rem, 21vw, 17rem); line-height: .8; letter-spacing: -.015em; }
+  h1, .pitch { display: grid; grid-template-columns: 1fr 1fr; }
+  .flow { text-align: right; color: $ink; }
+  .hold { text-align: left; color: #fff; }
+  .pitch { margin: clamp(1.4rem, 3vw, 2.6rem) 0 1.6rem; font-size: clamp(1.1rem, 2.4vw, 1.9rem); line-height: 1.2; }
+  .pitch .flow { padding: 0 .16em 0 1rem; }
+  .pitch .hold { padding: 0 1rem 0 .16em; }
+  .go { background: #fff; position: relative; z-index: 2; &:hover { background: #e9f0f1; } }
+}
+.fans { display: grid; grid-template-columns: 1fr 1fr; margin-top: 1.8rem; }
+.fan {
+  display: flex;
+  justify-content: center;
+  img {
+    width: clamp(6.2rem, 17vw, 14rem);
+    height: auto;
+    border-radius: 5%/3.6%;
+    margin: 0 -3%;
+    box-shadow: 0 6px 18px rgba(6, 22, 26, .35);
+  }
+  img:nth-child(1) { transform: rotate(-8deg) translateY(9%); }
+  img:nth-child(2) { z-index: 1; }
+  img:nth-child(3) { transform: rotate(8deg) translateY(9%); }
+}
+.hero .fan { margin-bottom: -5vw; }
+
+.home section.band { padding: clamp(3rem, 7vw, 5.5rem) 1.5rem; margin: 0; }
+.home section.hero { margin: 0; padding-top: clamp(2rem, 4vw, 3.5rem); }
+.home .band h2 { border: 0; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.02; margin: 0 0 1.1rem; padding: 0; }
+.band p { max-width: 34rem; }
+.cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(2rem, 6vw, 5rem);
+  max-width: 68rem;
+  margin: 0 auto;
+  align-items: center;
+  &.even { align-items: start; }
+}
+.fantasy-band {
+  background: $oxblood;
+  color: #fff;
+  .cols h2 { color: #fff; font-size: clamp(2.6rem, 6vw, 4.4rem); }
+  .go { margin-top: .6rem; }
+}
+
+// Escalation Track
+.track {
+  margin: 0;
+  ol { list-style: none; display: flex; align-items: flex-end; gap: 6px; height: 15rem; margin: 0 0 1rem; padding: 0; }
+  li { flex: 1; display: flex; justify-content: center; background: $saffron; color: $ink; font: 700 2.4rem/1 "Barlow Condensed", sans-serif; padding-top: .7rem; }
+  @for $i from 1 through 5 { li:nth-child(#{$i}) { height: percentage(calc(($i + 2) / 7)); } }
+  figcaption { font-size: 1rem; color: inherit; max-width: 34rem; }
+}
+
+// Card galleries
+.card-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(11.5rem, 44%), 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 1rem;
+  p { margin: 0; }
+  img { width: 100%; height: auto; border-radius: 5%/3.6%; box-shadow: 0 0 0 1px var(--line); display: block; }
+}
+.card-table summary { cursor: pointer; font-weight: 700; color: var(--link); padding: .4rem 0; }
+main table { display: block; overflow-x: auto; }
+
+// Print and play: the two versions
+.versions { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr)); gap: 1.2rem; margin: 1.5rem 0; }
+.version {
+  background: $teal;
+  color: #fff;
+  padding: 1.6rem 1.6rem 1.8rem;
+  text-align: center;
+  h3 { color: #fff; font-size: 2rem; margin: 1.2rem 0 .3rem; padding: 0; opacity: 1; .anchorjs-link { display: none; } }
+  img { width: 10.5rem; border-radius: 5%/3.6%; }
+  .go { margin: .25rem; }
+  p { margin-bottom: .8rem; }
+}
+.version-fantasy { background: $oxblood; }
 
 // "Other Formats" links get moved into #quarto-margin-sidebar by
 // assets/format-links-top.html. On mobile, #quarto-margin-sidebar is a grid
@@ -66,7 +182,7 @@ h1.title {
     width: 100% !important;
     margin-bottom: 2rem !important;
     padding-bottom: 1.5rem;
-    border-bottom: 1px solid #dee2e6;
+    border-bottom: 1px solid rgba(128, 150, 155, .4);
   }
 
   .quarto-alternate-formats ul {
@@ -91,29 +207,11 @@ h1.title {
   }
 }
 
-// Home page: a row of sample cards, two per row on phones
-.card-row > p {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1rem;
-  max-width: 60rem;
-  margin: 0 auto 1rem;
-
-  img {
-    width: 100%;
-    height: auto;
-    border-radius: 0.5rem;
-  }
-}
-
 @media (max-width: 767.98px) {
-  .card-row > p {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-// Wide card tables scroll inside the page
-main table {
-  display: block;
-  overflow-x: auto;
+  .cols { grid-template-columns: minmax(0, 1fr); }
+  .hero .fan img { width: 6.2rem; flex: none; margin: 0 -1.45rem; }
+  .hero .pitch { font-size: 1.05rem; }
+  .hero .fan { margin-bottom: -1.5rem; }
+  .fantasy-band .fan img { width: 34%; }
+  .track ol { height: 11rem; }
 }

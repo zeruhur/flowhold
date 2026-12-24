@@ -56,11 +56,13 @@ node sim/set0.js 1000
 To rebuild the PDFs you need Python, Node, and Chrome or Chromium:
 
 ```
-pip install playwright
+pip install playwright pillow
 playwright install chromium
 npm install --prefix print
 python3 print/build.py
 ```
+
+The script also updates the card images of the website in `docs/assets/cards/`.
 
 To use a browser that is already installed, skip the second command and set `CHROME` to its path.
 

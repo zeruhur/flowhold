@@ -11,7 +11,8 @@ INTRO = {
 def render():
     s = load("horde-and-hold")
     front = open(os.path.join(ROOT, "docs/set-0.md"), encoding="utf-8").read().split("---\n")[1]
-    front = front.replace("Flowhold Set 0", "Flowhold: Horde and Hold").replace("The Starter Set", "A Fantasy Version of Set 0")
+    front = front.replace("Flowhold Set 0", "Horde and Hold").replace("The Starter Set", "The Fantasy Version of Flowhold Set 0")
+    front = front.replace("  html: {}\n", "  html:\n    title-block-banner: \"#5E1B2B\"\n    body-classes: fantasy\n")
     out = ["---\n" + front + "---\n",
            "The mountain has one gate, two armies, and not enough room for both. Horde and Hold is [Set 0](set-0.md) with a fantasy flavor: ten sheets of nine cards, ready to print.\n",
            "Every number and effect is identical to Set 0, so the test results of Set 0 also apply here. Use one version or the other, and do not mix their cards in the same deck: the same card would have two names, and that breaks the limit of 3 copies.\n"]

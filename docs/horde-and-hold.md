@@ -1,13 +1,15 @@
 ---
-title: "Flowhold: Horde and Hold"
-subtitle: "A Fantasy Version of Set 0"
+title: "Horde and Hold"
+subtitle: "The Fantasy Version of Flowhold Set 0"
 author: "Roberto Bisceglie"
 version: "0.1, for Core Engine v0.2"
 lang: en
 license: "CC BY-SA 4.0"
 cover-logo: assets/logo.svg
 format:
-  html: {}
+  html:
+    title-block-banner: "#5E1B2B"
+    body-classes: fantasy
   typst:
     toc: true
     toc-depth: 2

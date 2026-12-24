@@ -1,73 +1,78 @@
 ---
 pagetitle: "Flowhold"
 description: "An open expandable card game engine to print and play at home"
-page-layout: full
+page-layout: custom
 format:
   html:
     toc: false
+    title-block-banner: false
 format-links: false
 ---
 
-::: {.text-center .py-4}
-![](docs/assets/logo.svg){width="110px" fig-alt="" fig-align="center"}
+```{=html}
+<main class="home">
+<section class="hero">
+  <h1><span class="flow">Flow</span><span class="hold">hold</span></h1>
+  <p class="pitch"><span class="flow">Spend it now,</span> <span class="hold">or hold it back.</span></p>
+  <a class="go" href="docs/print-and-play.html">Print the decks</a>
+  <div class="fans">
+    <div class="fan fan-flow">
+      <img src="docs/assets/cards/core-0-006.png" alt="Battering Ram, from the Vanguard deck" width="238" height="333">
+      <img src="docs/assets/cards/core-0-004.png" alt="Pathfinder, from the Vanguard deck" width="238" height="333">
+      <img src="docs/assets/cards/core-0-007.png" alt="Banner Champion, from the Vanguard deck" width="238" height="333">
+    </div>
+    <div class="fan fan-hold">
+      <img src="docs/assets/cards/core-0-021.png" alt="Night Watch, from the Bastion deck" width="238" height="333">
+      <img src="docs/assets/cards/core-0-022.png" alt="Old Guardian, from the Bastion deck" width="238" height="333">
+      <img src="docs/assets/cards/core-0-020.png" alt="Stone Tower, from the Bastion deck" width="238" height="333">
+    </div>
+  </div>
+</section>
 
-# [Flowhold]{.display-3 .fw-bold}
+<section class="band">
+  <div class="cols">
+    <div>
+      <h2>Two players, two decks, one hard choice</h2>
+      <p>You each defend a Stronghold with 20 Integrity. You pay for cards with Flow, and you can discard any card in your hand to get a little more.</p>
+      <p>Your Flow lasts through your opponent's turn. Use it all to attack, or keep some back to react when they do.</p>
+      <p>Flowhold is open source and made to print at home: ten sheets of paper, black and white.</p>
+    </div>
+    <figure class="track">
+      <ol>
+        <li><b>3</b></li><li><b>4</b></li><li><b>5</b></li><li><b>6</b></li><li><b>7</b></li>
+      </ol>
+      <figcaption>Damage speeds the game up. The first time a Stronghold drops to 15, 10, and 5, both players get 1 more Flow each turn, from 3 up to 7.</figcaption>
+    </figure>
+  </div>
+</section>
 
-[An Open Expandable Card Game Engine]{.lead}
+<section class="band fantasy-band">
+  <div class="cols">
+    <div>
+      <h2>Horde and Hold</h2>
+      <p>The mountain has one gate, two armies, and not enough room for both.</p>
+      <p>This is the same game with goblins, orcs, and dwarves. Every number and effect is identical, so print the version you like.</p>
+      <a class="go" href="docs/horde-and-hold.html">See the fantasy cards</a>
+    </div>
+    <div class="fan">
+      <img src="docs/assets/cards/hh-1-001.png" alt="Goblin Runner, from the Horde deck" width="238" height="333" loading="lazy">
+      <img src="docs/assets/cards/hh-1-013.png" alt="Dragonfire, from the Horde deck" width="238" height="333" loading="lazy">
+      <img src="docs/assets/cards/hh-1-015.png" alt="Gatekeeper, from the Hold deck" width="238" height="333" loading="lazy">
+    </div>
+  </div>
+</section>
 
-Two players, two decks, ten sheets of paper.
-
-[Print and play](docs/print-and-play.qmd){.btn .btn-dark .btn-lg .mt-2}
-:::
-
-::: {.card-row}
-![](docs/assets/cards/pathfinder.png){fig-alt="Pathfinder, a Persistent with Strength 3 and Resilience 3"}
-![](docs/assets/cards/battering-ram.png){fig-alt="Battering Ram, a Persistent with Strength 5 and Resilience 3"}
-![](docs/assets/cards/night-watch.png){fig-alt="Night Watch, a Persistent with the Swift keyword"}
-![](docs/assets/cards/the-long-wall.png){fig-alt="The Long Wall, a Stronghold with the Fortify ability"}
-:::
-
-## How it plays
-
-Each player defends a Stronghold with 20 Integrity. You pay for cards with Flow, and any card in your hand can be discarded to get a little more. Your Flow lasts through your opponent's turn, so every turn asks the same question: spend it now, or hold some back to react?
-
-When a Stronghold is damaged, both players start to receive more Flow. The game speeds up as it gets closer to the end.
-
-## What is here
-
-::: {.grid .py-2}
-
-::: {.g-col-12 .g-col-md-6}
-### Core Engine
-
-The complete rules. They have no setting. Community modules can add themes, factions, card types, and keywords, and cards from different modules can be played together.
-
-[Read the rules](docs/core-engine.md)
-:::
-
-::: {.g-col-12 .g-col-md-6}
-### Set 0
-
-The starter set: Vanguard attacks early, Bastion defends and reacts. It also includes eight Strongholds and the questions that need an answer from playtesters.
-
-[See the cards](docs/set-0.md)
-:::
-
-:::
-
-## Horde and Hold
-
-Do you prefer goblins and dwarves? This is the same game with a fantasy flavor. Every number and effect is identical to Set 0.
-
-::: {.card-row}
-![](docs/assets/cards/goblin-stalker.png){fig-alt="Goblin Stalker, a Persistent with Strength 3 and Resilience 3"}
-![](docs/assets/cards/orc-warlord.png){fig-alt="Orc Warlord, a Persistent with Strength 5 and Resilience 5"}
-![](docs/assets/cards/tunnel-fighter.png){fig-alt="Tunnel Fighter, a Persistent with the Swift keyword"}
-![](docs/assets/cards/the-mountain-gate.png){fig-alt="The Mountain Gate, a Stronghold with the Fortify ability"}
-:::
-
-[See the fantasy cards](docs/horde-and-hold.md)
-
-## Help test it
-
-Flowhold is a draft. Bots have played thousands of games with it, but simple bots cannot say whether it is fun. If you play a game, [open an issue](https://github.com/zeruhur/flowhold/issues) and say which decks you used, who went first, who won, and how many turns it took.
+<section class="band">
+  <div class="cols even">
+    <div>
+      <h2>Learn it, then change it</h2>
+      <p>The <a href="docs/core-engine.html">Core Engine</a> has the complete rules, with no setting. <a href="docs/set-0.html">Set 0</a> shows every card in the two starter decks. You can design your own modules: cards from different ones can be played together.</p>
+    </div>
+    <div>
+      <h2>Tell us if it is fun</h2>
+      <p>Flowhold is a draft. Bots have played thousands of games, but simple bots cannot say whether they enjoyed it. After a game, <a href="https://github.com/zeruhur/flowhold/issues">open an issue</a> with the decks you used, who went first, who won, and how many turns it took.</p>
+    </div>
+  </div>
+</section>
+</main>
+```

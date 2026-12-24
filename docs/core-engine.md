@@ -7,7 +7,9 @@ lang: en
 license: "CC BY-SA 4.0"
 cover-logo: assets/logo.svg
 format:
-  html: {}
+  html:
+    title-block-banner: "#F5B32B"
+    title-block-banner-color: "#0E2A30"
   typst:
     toc: true
     toc-depth: 2

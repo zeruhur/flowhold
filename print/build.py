@@ -1,6 +1,7 @@
 # Builds the cards and quick rules of each set in dist/ from data/. See README.md.
 # python3 print/build.py [set-0 | horde-and-hold]
-import math,os,random,re,subprocess,sys
+import io,math,os,random,re,subprocess,sys
+from PIL import Image
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0,'../tools')
 from sets import load
@@ -131,6 +132,11 @@ with sync_playwright() as p:
         if h=='cards':
             os.makedirs('../docs/assets/cards',exist_ok=True)
             z=b.new_page(device_scale_factor=2);z.goto(f'file://{os.getcwd()}/{h}.html');z.evaluate('document.fonts.ready')
-            for n in (('Goblin Stalker','Orc Warlord','Tunnel Fighter','The Mountain Gate') if TH else ('Pathfinder','Battering Ram','Night Watch','The Long Wall')):
-                z.locator('.card').filter(has_text=n).first.screenshot(path=f"../docs/assets/cards/{n.lower().replace(' ','-')}.png")
+            seen=set()
+            for e in z.locator('.card').all():
+                code=re.search(r'[A-Z]+-\d-\d{3}',e.inner_text())[0].lower()
+                if code in seen:continue
+                seen.add(code)
+                im=Image.open(io.BytesIO(e.screenshot())).convert('L').quantize(16)
+                im.save(f'../docs/assets/cards/{code}.png',optimize=True)
         g.pdf(path=f'../dist/{o}.pdf',width=w,height=hh,print_background=True,prefer_css_page_size=True)
